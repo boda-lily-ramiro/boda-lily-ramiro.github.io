@@ -1,0 +1,571 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Lily & Ramiro · 18.09.2027</title>
+<meta name="description" content="Nos casamos el 18 de septiembre de 2027 en Campaspero. Toda la información de la boda y la confirmación de asistencia.">
+<meta property="og:title" content="Lily & Ramiro · 18 · 09 · 2027">
+<meta property="og:description" content="¡Nos casamos! Abre tu invitación.">
+<meta property="og:image" content="https://boda-lily-ramiro.github.io/img/og.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#fbf6f0">
+<meta name="robots" content="noindex">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%23b4532f'/%3E%3Ctext x='32' y='41' font-family='Georgia' font-size='24' fill='%23fff' text-anchor='middle'%3EL%26R%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Jost:wght@300;400;500;600&family=Pinyon+Script&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#fbf6f0;--bg2:#f4ebe1;--paper:#fffdf9;--ink:#2f2520;--mute:#85746a;--line:#e9dccf;--t:#b4532f;--t2:#d0805c;--td:#7d3519;--sage:#7f8f6e;--sage2:#dfe5d6;--gold:#c49a5a;--sh:0 1px 2px rgba(80,40,20,.06),0 18px 40px -22px rgba(80,40,20,.35);--ease:cubic-bezier(.2,.8,.2,1)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:300 17px/1.65 Jost,system-ui,sans-serif;overflow-x:clip}
+img{max-width:100%;display:block}
+a{color:inherit}
+.script{font-family:"Pinyon Script",cursive;font-weight:400}
+.serif{font-family:"Cormorant Garamond",Georgia,serif}
+h2{font:500 clamp(34px,6vw,56px)/1.05 "Cormorant Garamond",Georgia,serif;margin:0;letter-spacing:-.01em}
+h3{font:500 26px/1.15 "Cormorant Garamond",Georgia,serif;margin:0}
+.k{font:500 12px/1 Jost,sans-serif;letter-spacing:.32em;text-transform:uppercase;color:var(--t)}
+.wrap{max-width:1080px;margin:0 auto;padding:0 max(5vw,18px)}
+section{padding:clamp(72px,11vw,130px) 0;position:relative}
+.center{text-align:center}
+.lead{font:400 clamp(20px,2.6vw,24px)/1.5 "Cormorant Garamond",serif;color:var(--mute);max-width:620px;margin:18px auto 0}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;border:0;border-radius:999px;background:var(--t);color:#fff;font:500 15px/1 Jost,sans-serif;letter-spacing:.08em;text-transform:uppercase;padding:18px 30px;min-height:54px;cursor:pointer;text-decoration:none;box-shadow:0 12px 26px -12px rgba(180,83,47,.7);transition:transform .2s var(--ease),background .2s}
+.btn:hover{background:var(--td);transform:translateY(-2px)}
+.btn.ghost{background:transparent;color:var(--t);box-shadow:inset 0 0 0 1.5px var(--t)}
+.btn.ghost:hover{background:var(--t);color:#fff}
+.btn.sm{padding:12px 18px;min-height:44px;font-size:13px}
+:focus-visible{outline:2px solid var(--t);outline-offset:3px}
+
+/* ---------- Sobre ---------- */
+#intro{position:fixed;inset:0;z-index:100;display:grid;place-items:center;background:radial-gradient(1200px 700px at 50% 30%,#fffaf4,#efe2d3);transition:opacity .9s var(--ease),visibility .9s}
+#intro.gone{opacity:0;visibility:hidden}
+.env-wrap{display:grid;justify-items:center;gap:26px;text-align:center;padding:20px}
+.env-to{font:400 clamp(22px,5vw,30px)/1.2 "Cormorant Garamond",serif;color:var(--mute);min-height:1.2em}
+.env-to b{font-family:"Pinyon Script",cursive;font-weight:400;font-size:1.6em;color:var(--td)}
+.env{position:relative;width:min(86vw,380px);aspect-ratio:3/2;perspective:1200px;cursor:pointer;border:0;padding:0;background:none}
+.env .back{position:absolute;inset:0;background:#e9d6c3;border-radius:6px;box-shadow:0 30px 60px -30px rgba(80,40,20,.55)}
+.env .letter{position:absolute;left:6%;right:6%;top:8%;bottom:8%;background:var(--paper);border-radius:4px;display:grid;place-items:center;transition:transform 1.1s .55s var(--ease);box-shadow:0 2px 6px rgba(0,0,0,.08)}
+.env .letter span{font-family:"Pinyon Script",cursive;font-size:clamp(30px,8vw,44px);color:var(--td)}
+.env .front{position:absolute;inset:0;border-radius:6px;background:linear-gradient(155deg,#f3e3d2 0 50%,transparent 50.2%),linear-gradient(205deg,#f0dfcc 0 50%,transparent 50.2%) right/100% 100% no-repeat,#ecd9c5;clip-path:polygon(0 0,50% 55%,100% 0,100% 100%,0 100%);z-index:2}
+.env .flap{position:absolute;left:0;right:0;top:0;height:62%;background:linear-gradient(#e5cdb5,#dcc0a5);clip-path:polygon(0 0,100% 0,50% 100%);transform-origin:top;transition:transform .7s var(--ease),z-index 0s .35s;z-index:3;border-radius:6px 6px 0 0}
+.env .seal{position:absolute;left:50%;top:62%;width:64px;height:64px;margin:-32px 0 0 -32px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#d06b45,#9c3f1f 70%);display:grid;place-items:center;color:#fbe9dc;font:500 18px/1 "Cormorant Garamond",serif;letter-spacing:.02em;box-shadow:0 4px 10px rgba(90,30,10,.4),inset 0 0 0 4px rgba(255,255,255,.12);z-index:4;transition:opacity .3s,transform .4s}
+.env.open .flap{transform:rotateX(180deg);z-index:0}
+.env.open .seal{opacity:0;transform:scale(.6)}
+.env.open .letter{transform:translateY(-58%);z-index:1}
+.env-hint{font:500 12px/1 Jost;letter-spacing:.3em;text-transform:uppercase;color:var(--t);animation:pulse 2s ease-in-out infinite}
+@keyframes pulse{50%{opacity:.4}}
+
+/* ---------- Navegación ---------- */
+.nav{position:fixed;top:0;left:0;right:0;z-index:50;transition:background .3s,box-shadow .3s,transform .4s var(--ease);padding-top:env(safe-area-inset-top,0px)}
+.nav.solid{background:rgba(251,246,240,.9);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);box-shadow:0 1px 0 var(--line)}
+.nav .in{display:flex;align-items:center;justify-content:space-between;gap:14px;height:64px}
+.mono{font:500 22px/1 "Cormorant Garamond",serif;letter-spacing:.04em;text-decoration:none;color:#fff;transition:color .3s}
+.nav.solid .mono{color:var(--td)}
+.links{display:flex;gap:26px;font:500 13px/1 Jost;letter-spacing:.16em;text-transform:uppercase}
+.links a{text-decoration:none;color:rgba(255,255,255,.92);transition:color .3s}
+.nav.solid .links a{color:var(--ink)}
+.links a:hover{color:var(--t2)!important}
+.lang{display:flex;border-radius:999px;overflow:hidden;box-shadow:inset 0 0 0 1px rgba(255,255,255,.6)}
+.nav.solid .lang{box-shadow:inset 0 0 0 1px var(--line)}
+.lang button{border:0;background:none;color:#fff;font:500 12px/1 Jost;letter-spacing:.1em;padding:9px 11px;cursor:pointer;min-height:34px}
+.nav.solid .lang button{color:var(--mute)}
+.lang button.on{background:rgba(255,255,255,.25)}
+.nav.solid .lang button.on{background:var(--t);color:#fff}
+@media(max-width:760px){.links{display:none}}
+
+/* ---------- Portada ---------- */
+.hero{position:relative;min-height:100svh;display:grid;place-items:center;text-align:center;color:#fff;overflow:hidden;padding:110px 18px 90px}
+.hero .bg{position:absolute;inset:-6% 0 0;background:url(img/jardin.jpg) center 28%/cover;transform:scale(1.08);will-change:transform}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(40,20,10,.45) 0%,rgba(40,20,10,.15) 35%,rgba(40,20,10,.55) 75%,rgba(40,20,10,.75) 100%)}
+.hero .c{position:relative;z-index:1;display:grid;justify-items:center;gap:10px}
+.hero .k{color:#fde9dc}
+.names{font-family:"Pinyon Script",cursive;font-size:clamp(64px,15vw,150px);line-height:1.05;margin:6px 0 0;text-shadow:0 4px 30px rgba(0,0,0,.25)}
+.names em{font-style:normal;font-size:.55em;vertical-align:.25em;padding:0 .12em;color:#f6c9ae}
+.date{font:500 clamp(22px,4vw,32px)/1 "Cormorant Garamond",serif;letter-spacing:.3em;margin-top:6px}
+.place{font:400 15px/1.4 Jost;letter-spacing:.24em;text-transform:uppercase;opacity:.9}
+.hello{font:italic 400 clamp(20px,3.5vw,26px)/1.3 "Cormorant Garamond",serif;opacity:.95;min-height:1.3em}
+.cd{display:flex;gap:clamp(10px,3vw,22px);margin-top:22px}
+.cd div{min-width:clamp(64px,16vw,92px);padding:14px 6px 12px;border-radius:16px;background:rgba(255,255,255,.12);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);box-shadow:inset 0 0 0 1px rgba(255,255,255,.28)}
+.cd b{display:block;font:500 clamp(30px,7vw,46px)/1 "Cormorant Garamond",serif;font-variant-numeric:tabular-nums}
+.cd span{font:500 11px/1 Jost;letter-spacing:.2em;text-transform:uppercase;opacity:.85}
+.hero .cta{margin-top:26px;display:flex;gap:12px;flex-wrap:wrap;justify-content:center}
+.hero .btn.ghost{color:#fff;box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.8)}
+.hero .btn.ghost:hover{background:#fff;color:var(--td)}
+.scroll{position:absolute;bottom:22px;left:50%;transform:translateX(-50%);z-index:1;width:26px;height:42px;border-radius:14px;box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.7)}
+.scroll::after{content:"";position:absolute;left:50%;top:9px;width:4px;height:8px;margin-left:-2px;border-radius:2px;background:#fff;animation:sc 1.8s infinite}
+@keyframes sc{0%{opacity:0;transform:translateY(0)}30%{opacity:1}100%{opacity:0;transform:translateY(14px)}}
+
+/* ---------- Ornamentos ---------- */
+.vine{display:block;margin:0 auto 18px;width:min(240px,60vw);height:auto;color:var(--sage)}
+.vine path{stroke:currentColor;fill:none;stroke-width:1.4;stroke-linecap:round;stroke-dasharray:var(--l,600);stroke-dashoffset:var(--l,600);transition:stroke-dashoffset 2.2s var(--ease)}
+.vine .lf{fill:currentColor;stroke:none;opacity:0;transition:opacity .8s 1.2s}
+.vine.in path{stroke-dashoffset:0}.vine.in .lf{opacity:.85}
+.rv{opacity:0;transform:translateY(28px);transition:opacity .9s var(--ease),transform .9s var(--ease)}
+.rv.in{opacity:1;transform:none}
+.d1{transition-delay:.1s}.d2{transition-delay:.2s}.d3{transition-delay:.3s}
+
+/* ---------- Historia ---------- */
+#historia{background:var(--bg)}
+.story{display:grid;gap:clamp(40px,7vw,90px);margin-top:60px}
+.chap{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,5vw,70px);align-items:center}
+.chap:nth-child(even) .ph{order:2}
+.ph{position:relative;justify-self:center;width:min(100%,400px)}
+.pol{background:#fff;padding:14px 14px 56px;box-shadow:var(--sh);transform:rotate(var(--r,-3deg));transition:transform .6s var(--ease)}
+.pol:hover{transform:rotate(0) scale(1.02)}
+.pol img{aspect-ratio:4/5;object-fit:cover;width:100%}
+.pol figcaption{position:absolute;left:0;right:0;bottom:14px;text-align:center;font:400 26px/1 "Pinyon Script",cursive;color:var(--td)}
+.tape{position:absolute;top:-12px;left:50%;width:110px;height:30px;margin-left:-55px;background:rgba(223,229,214,.85);transform:rotate(-4deg);box-shadow:0 1px 2px rgba(0,0,0,.06)}
+.chap .tx .yr{font:500 clamp(46px,8vw,76px)/1 "Cormorant Garamond",serif;color:var(--t);opacity:.9}
+.chap .tx h3{font-size:clamp(28px,4vw,36px);margin:6px 0 12px}
+.chap .tx p{margin:0;color:var(--mute);font-size:18px}
+@media(max-width:720px){.chap{grid-template-columns:1fr;text-align:center}.chap:nth-child(even) .ph{order:0}.ph{width:min(84%,360px)}}
+
+/* ---------- El día ---------- */
+#dia{background:linear-gradient(180deg,var(--bg2),var(--bg))}
+.places{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:24px;margin-top:56px}
+.place-c{background:var(--paper);border-radius:28px;padding:34px 30px 30px;box-shadow:var(--sh);display:grid;gap:12px;justify-items:center;text-align:center;position:relative;overflow:hidden}
+.place-c::before{content:"";position:absolute;inset:0 0 auto;height:6px;background:linear-gradient(90deg,var(--t2),var(--t),var(--gold))}
+.place-c svg.ic{width:84px;height:84px;color:var(--t)}
+.place-c .time{font:500 44px/1 "Cormorant Garamond",serif;color:var(--td)}
+.place-c p{margin:0;color:var(--mute)}
+.place-c .row{display:flex;gap:10px;flex-wrap:wrap;justify-content:center;margin-top:8px}
+.tl{list-style:none;padding:0;margin:70px auto 0;max-width:560px;position:relative;text-align:left}
+.tl::before{content:"";position:absolute;left:31px;top:10px;bottom:10px;width:1.5px;background:linear-gradient(var(--t2),var(--sage))}
+.tl li{display:grid;grid-template-columns:64px 1fr;gap:18px;align-items:center;padding:12px 0}
+.tl .dot{width:64px;height:64px;border-radius:50%;background:var(--paper);box-shadow:var(--sh),inset 0 0 0 1.5px var(--line);display:grid;place-items:center;position:relative;z-index:1}
+.tl .dot svg{width:28px;height:28px;color:var(--t);stroke:currentColor;fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+.tl b{display:block;font:500 24px/1.2 "Cormorant Garamond",serif}
+.tl small{color:var(--mute);font-size:15px}
+
+/* ---------- Bloques info ---------- */
+.info{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:22px;margin-top:50px}
+.info .card{background:var(--paper);border-radius:24px;padding:28px;box-shadow:var(--sh);display:grid;gap:10px;align-content:start}
+.info .card .ic{width:52px;height:52px;border-radius:16px;background:var(--bg2);display:grid;place-items:center}
+.info .card .ic svg{width:28px;height:28px;color:var(--t);stroke:currentColor;fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+.info .card p{margin:0;color:var(--mute);font-size:16px}
+.band{background:var(--td);color:#fdeee5;overflow:hidden}
+.band h2{color:#fff}.band .k{color:#f2b393}.band .lead{color:#f3d6c6}
+.band .iban{margin:26px auto 0;display:inline-flex;gap:12px;align-items:center;flex-wrap:wrap;justify-content:center;background:rgba(255,255,255,.08);border-radius:18px;padding:14px 18px;font:500 clamp(16px,3.6vw,22px)/1.3 "Cormorant Garamond",serif;letter-spacing:.06em}
+.band .btn{background:#fff;color:var(--td)}
+
+/* ---------- Galería ---------- */
+.strip{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding:10px max(5vw,18px) 30px;scrollbar-width:none;margin-top:40px}
+.strip::-webkit-scrollbar{display:none}
+.strip img{flex:none;width:min(70vw,320px);aspect-ratio:3/4;object-fit:cover;border-radius:22px;scroll-snap-align:center;box-shadow:var(--sh)}
+
+/* ---------- RSVP ---------- */
+#rsvp{background:radial-gradient(900px 500px at 50% 0,#fff6ee,var(--bg))}
+.form{max-width:640px;margin:48px auto 0;background:var(--paper);border-radius:30px;box-shadow:var(--sh);padding:clamp(24px,5vw,44px);position:relative}
+.prog{height:4px;border-radius:4px;background:var(--bg2);overflow:hidden;margin-bottom:26px}
+.prog i{display:block;height:100%;background:linear-gradient(90deg,var(--t2),var(--t));transition:width .5s var(--ease)}
+.step{display:none;animation:st .5s var(--ease)}
+.step.on{display:grid;gap:18px}
+@keyframes st{from{opacity:0;transform:translateX(16px)}}
+.q{font:500 clamp(26px,5vw,32px)/1.2 "Cormorant Garamond",serif;margin:0}
+.hint{color:var(--mute);font-size:15px;margin:-8px 0 0}
+label.f{display:grid;gap:6px;font:500 13px/1.2 Jost;letter-spacing:.06em;color:var(--mute)}
+input[type=text],input[type=email],input[type=tel],textarea,select{font:400 17px/1.4 Jost,sans-serif;color:var(--ink);background:var(--bg);border:1.5px solid var(--line);border-radius:14px;padding:14px 16px;width:100%;min-height:52px;transition:border-color .2s,background .2s}
+textarea{min-height:110px;resize:vertical}
+input:focus,textarea:focus,select:focus{outline:none;border-color:var(--t);background:#fff}
+.opts{display:grid;gap:10px}
+.opts.two{grid-template-columns:1fr 1fr}
+.opt{position:relative}
+.opt input{position:absolute;opacity:0;pointer-events:none}
+.opt span{display:flex;gap:12px;align-items:center;border:1.5px solid var(--line);border-radius:16px;padding:16px 18px;cursor:pointer;background:var(--bg);font-weight:400;transition:all .2s;min-height:58px}
+.opt span em{font-style:normal;font-size:22px}
+.opt span small{display:block;color:var(--mute);font-size:13px;line-height:1.3}
+.opt input:checked+span{border-color:var(--t);background:#fff3ec;box-shadow:0 0 0 3px rgba(180,83,47,.12)}
+.opt input:focus-visible+span{outline:2px solid var(--t);outline-offset:2px}
+.big .opt span{flex-direction:column;justify-content:center;text-align:center;padding:24px 14px;font:500 22px/1.2 "Cormorant Garamond",serif}
+.big .opt span em{font-size:34px}
+.pp{border:1.5px solid var(--line);border-radius:18px;padding:16px;display:grid;gap:12px;background:var(--bg)}
+.pp .h{display:flex;justify-content:space-between;align-items:center;gap:10px}
+.pp .h b{font:500 22px/1.1 "Cormorant Garamond",serif}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{border:1.5px solid var(--line);background:#fff;border-radius:999px;padding:9px 14px;font:400 15px/1 Jost;cursor:pointer;min-height:42px;transition:all .2s;color:var(--ink)}
+.chip.on{background:var(--t);border-color:var(--t);color:#fff}
+.x{border:0;background:none;color:var(--mute);font-size:22px;cursor:pointer;width:40px;height:40px;border-radius:12px}
+.x:hover{background:var(--bg2)}
+.nav-b{display:flex;justify-content:space-between;gap:12px;margin-top:8px}
+.nav-b .btn{flex:1}
+.link{border:0;background:none;color:var(--t);font:500 15px Jost;cursor:pointer;text-decoration:underline;text-underline-offset:4px;padding:8px 0;justify-self:start}
+.sum{display:grid;gap:8px;font-size:16px}
+.sum div{display:flex;justify-content:space-between;gap:16px;border-bottom:1px dashed var(--line);padding:8px 0}
+.sum div span:first-child{color:var(--mute)}
+.sum div span:last-child{text-align:right}
+.err{color:#b3463a;font-size:15px;margin:0}
+.done{text-align:center;display:grid;gap:16px;justify-items:center}
+.done .ring{width:96px;height:96px;border-radius:50%;background:var(--sage2);display:grid;place-items:center}
+.done .ring svg{width:46px;height:46px;stroke:var(--sage);fill:none;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:60;stroke-dashoffset:60;animation:tick .8s .2s var(--ease) forwards}
+@keyframes tick{to{stroke-dashoffset:0}}
+
+/* ---------- FAQ ---------- */
+.faq{max-width:720px;margin:44px auto 0;display:grid;gap:12px}
+.faq details{background:var(--paper);border-radius:20px;box-shadow:var(--sh);padding:0 22px}
+.faq summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:14px;padding:20px 0;font:500 21px/1.3 "Cormorant Garamond",serif}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";font:300 28px/1 Jost;color:var(--t);transition:transform .3s}
+.faq details[open] summary::after{transform:rotate(45deg)}
+.faq details p{margin:0 0 20px;color:var(--mute)}
+
+footer{background:var(--ink);color:#e9dcd2;text-align:center;padding:80px 18px calc(110px + env(safe-area-inset-bottom,0px))}
+footer .script{font-size:clamp(54px,12vw,96px);color:#fff;line-height:1}
+footer p{margin:10px 0 0;letter-spacing:.3em;font-size:13px;text-transform:uppercase;opacity:.8}
+
+.fab{position:fixed;left:50%;bottom:calc(16px + env(safe-area-inset-bottom,0px));transform:translate(-50%,140%);z-index:40;transition:transform .5s var(--ease)}
+.fab.show{transform:translate(-50%,0)}
+@media(min-width:761px){.fab{display:none}}
+#confetti{position:fixed;inset:0;pointer-events:none;z-index:120}
+.toast{position:fixed;left:50%;bottom:90px;transform:translateX(-50%) translateY(20px);background:var(--ink);color:#fff;padding:12px 20px;border-radius:999px;font-size:15px;opacity:0;transition:all .3s;z-index:130;pointer-events:none}
+.toast.on{opacity:1;transform:translateX(-50%)}
+body.std .no-std{display:none!important}
+body:not(.std) .only-std{display:none!important}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}.vine path{stroke-dashoffset:0}.vine .lf{opacity:.85}}
+</style>
+</head>
+<body>
+<canvas id="confetti"></canvas>
+<div class="toast" id="toast"></div>
+
+<!-- Sobre -->
+<div id="intro" role="dialog" aria-label="Invitación">
+  <div class="env-wrap">
+    <p class="env-to" id="envTo"></p>
+    <button class="env" id="env" aria-label="Abrir la invitación">
+      <div class="back"></div>
+      <div class="letter"><span>Lily &amp; Ramiro</span></div>
+      <div class="front"></div>
+      <div class="flap"></div>
+      <div class="seal">L&amp;R</div>
+    </button>
+    <p class="env-hint" data-t="abrir">Toca para abrir</p>
+  </div>
+</div>
+
+<nav class="nav" id="nav"><div class="wrap in">
+  <a href="#top" class="mono">L&amp;R</a>
+  <div class="links"><a href="#historia" data-t="nHist">Historia</a><a href="#dia" data-t="nDia">El día</a><a href="#info" class="no-std" data-t="nInfo">Info</a><a href="#rsvp" class="no-std" data-t="nRsvp">Confirmar</a></div>
+  <div class="lang"><button data-l="es">ES</button><button data-l="en">EN</button></div>
+</div></nav>
+
+<header class="hero" id="top">
+  <div class="bg" id="heroBg"></div>
+  <div class="c">
+    <p class="hello" id="hello"></p>
+    <p class="k" data-t="nosCasamos">¡Nos casamos!</p>
+    <h1 class="names">Lily <em>&amp;</em> Ramiro</h1>
+    <p class="date">18 · 09 · 2027</p>
+    <p class="place">Campaspero · Ribera del Duero</p>
+    <div class="cd" id="cd" aria-live="off">
+      <div><b id="cdD">000</b><span data-t="dias">días</span></div>
+      <div><b id="cdH">00</b><span data-t="horas">horas</span></div>
+      <div><b id="cdM">00</b><span data-t="min">min</span></div>
+      <div><b id="cdS">00</b><span data-t="seg">seg</span></div>
+    </div>
+    <div class="cta">
+      <a class="btn no-std" href="#rsvp" data-t="confirmar">Confirmar asistencia</a>
+      <button class="btn ghost" data-cal data-t="calendario">Añadir al calendario</button>
+    </div>
+  </div>
+  <div class="scroll" aria-hidden="true"></div>
+</header>
+
+<section id="std-msg" class="only-std center">
+  <div class="wrap rv">
+    <svg class="vine" viewBox="0 0 240 40"><path d="M5 20 C40 0,80 40,120 20 S200 0,235 20"/><ellipse class="lf" cx="62" cy="15" rx="6" ry="3" transform="rotate(-30 62 15)"/><ellipse class="lf" cx="178" cy="25" rx="6" ry="3" transform="rotate(30 178 25)"/></svg>
+    <p class="k">Save the date</p>
+    <h2 data-t="stdT">Reservad la fecha</h2>
+    <p class="lead" data-t="stdP">Nos casamos el 18 de septiembre de 2027 en Campaspero y queremos que estéis. La invitación formal, con todos los detalles, llegará más adelante.</p>
+  </div>
+</section>
+
+<!-- Historia -->
+<section id="historia">
+  <div class="wrap center">
+    <svg class="vine rv" viewBox="0 0 240 40"><path d="M5 20 C40 0,80 40,120 20 S200 0,235 20"/><ellipse class="lf" cx="62" cy="15" rx="6" ry="3" transform="rotate(-30 62 15)"/><ellipse class="lf" cx="178" cy="25" rx="6" ry="3" transform="rotate(30 178 25)"/><circle class="lf" cx="120" cy="20" r="3"/></svg>
+    <p class="k rv" data-t="histK">Nuestra historia</p>
+    <h2 class="rv d1" data-t="histT">Cómo llegamos hasta aquí</h2>
+  </div>
+  <div class="wrap story">
+    <div class="chap">
+      <figure class="ph rv"><div class="pol" style="--r:-3deg"><div class="tape"></div><img src="img/playa.jpg" alt="Lily y Ramiro en la playa" loading="lazy"><figcaption data-t="c1">Donde todo empezó</figcaption></div></figure>
+      <div class="tx rv d1"><div class="yr">2018</div><h3 data-t="h1">Dos Erasmus en Dortmund</h3><p data-t="p1">Una escapada a Ámsterdam, un 24 de marzo y una conversación que no se acabó nunca.</p></div>
+    </div>
+    <div class="chap">
+      <figure class="ph rv"><div class="pol" style="--r:3deg"><div class="tape"></div><img src="img/mirador.jpg" alt="Lily y Ramiro en un mirador" loading="lazy"><figcaption data-t="c2">Siempre de viaje</figcaption></div></figure>
+      <div class="tx rv d1"><div class="yr" data-t="y2">Después</div><h3 data-t="h2">De Mallorca a Valladolid</h3><p data-t="p2">Lily cambió el mar por la meseta y empezamos a construir nuestra vida juntos, con muchos kilómetros y planes por el camino.</p></div>
+    </div>
+    <div class="chap">
+      <figure class="ph rv"><div class="pol" style="--r:-2deg"><div class="tape"></div><img src="img/pedida.jpg" alt="Lily enseñando el anillo de pedida" loading="lazy"><figcaption data-t="c3">¡Dijo que sí!</figcaption></div></figure>
+      <div class="tx rv d1"><div class="yr">21·11·2026</div><h3 data-t="h3">La pregunta</h3><p data-t="p3">Un anillo, una pregunta y la respuesta más fácil del mundo.</p></div>
+    </div>
+    <div class="chap">
+      <figure class="ph rv"><div class="pol" style="--r:2deg"><div class="tape"></div><img src="img/jardin.jpg" alt="Lily y Ramiro en un jardín" loading="lazy"><figcaption data-t="c4">Y ahora, vosotros</figcaption></div></figure>
+      <div class="tx rv d1"><div class="yr">18·09·2027</div><h3 data-t="h4">El gran día</h3><p data-t="p4">Queremos celebrarlo rodeados de las personas que más queremos. Es decir: contigo.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- El día -->
+<section id="dia">
+  <div class="wrap center">
+    <p class="k rv" data-t="diaK">El gran día</p>
+    <h2 class="rv d1" data-t="diaT">Sábado, 18 de septiembre de 2027</h2>
+    <div class="places">
+      <article class="place-c rv">
+        <svg class="ic" viewBox="0 0 84 84" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M42 6v12M36 11h12"/><path d="M30 34l12-14 12 14"/><path d="M30 34v40h24V34"/><path d="M14 74V48l16-10M70 74V48L54 38"/><path d="M38 74V62a4 4 0 0 1 8 0v12"/><circle cx="42" cy="44" r="4"/><path d="M8 74h68"/></svg>
+        <p class="k" data-t="cer">Ceremonia</p>
+        <div class="time">13:00 h</div>
+        <h3>Iglesia de Santo Domingo de Guzmán</h3>
+        <p>Campaspero (Valladolid)</p>
+        <div class="row"><a class="btn sm ghost" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Iglesia+de+Santo+Domingo+de+Guzm%C3%A1n+Campaspero+Valladolid" data-t="llegar">Cómo llegar</a></div>
+      </article>
+      <article class="place-c rv d1">
+        <svg class="ic" viewBox="0 0 84 84" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M30 10h24l-2 18a10 10 0 0 1-20 0z"/><path d="M42 38v24M32 66h20"/><path d="M33 22h18"/><circle cx="18" cy="56" r="4"/><circle cx="12" cy="64" r="4"/><circle cx="22" cy="64" r="4"/><circle cx="17" cy="72" r="4"/><path d="M18 52c0-6 4-10 10-10"/><path d="M62 50c6-4 14-2 16 4-6 2-12 0-16-4z"/></svg>
+        <p class="k" data-t="cel">Celebración</p>
+        <div class="time" data-t="tras">Después</div>
+        <h3>Dehesa de los Canónigos</h3>
+        <p data-t="finca">Finca y bodega en la Ribera del Duero</p>
+        <div class="row"><a class="btn sm ghost" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Dehesa+de+los+Can%C3%B3nigos+Pesquera+de+Duero" data-t="llegar">Cómo llegar</a></div>
+      </article>
+    </div>
+    <ul class="tl">
+      <li class="rv"><span class="dot"><svg viewBox="0 0 24 24"><path d="M12 2v5M9.5 4.5h5M7 21V11l5-4 5 4v10M5 21h14"/></svg></span><div><b data-t="t1">Ceremonia</b><small data-t="t1s">13:00 · Iglesia de Campaspero</small></div></li>
+      <li class="rv"><span class="dot"><svg viewBox="0 0 24 24"><rect x="3" y="8" width="18" height="9" rx="2"/><path d="M6 17v2M18 17v2M3 12h18M7 8V5h10v3"/></svg></span><div><b data-t="t2">Traslado a la finca</b><small data-t="t2s">Con autobús para quien lo necesite</small></div></li>
+      <li class="rv"><span class="dot"><svg viewBox="0 0 24 24"><path d="M8 3h8l-1 7a3 3 0 0 1-6 0z"/><path d="M12 13v7M9 20h6"/></svg></span><div><b data-t="t3">Cóctel</b><small data-t="t3s">Entre viñedos y jardines</small></div></li>
+      <li class="rv"><span class="dot"><svg viewBox="0 0 24 24"><path d="M5 3v8a2 2 0 0 0 4 0V3M7 11v10M17 3c-2 0-3 3-3 6s1 4 3 4v8"/></svg></span><div><b data-t="t4">Comida</b><small data-t="t4s">Cocina de Castilla Termal</small></div></li>
+      <li class="rv"><span class="dot"><svg viewBox="0 0 24 24"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg></span><div><b data-t="t5">Música en directo</b><small data-t="t5s">Un concierto para empezar la fiesta</small></div></li>
+      <li class="rv"><span class="dot"><svg viewBox="0 0 24 24"><path d="M12 2l1.8 5.6H20l-5 3.6 1.9 5.8L12 13.4 7.1 17l1.9-5.8-5-3.6h6.2z"/></svg></span><div><b data-t="t6">¡Fiesta!</b><small data-t="t6s">DJ, barra libre y a bailar</small></div></li>
+    </ul>
+  </div>
+</section>
+
+<!-- Info -->
+<section id="info" class="no-std">
+  <div class="wrap center">
+    <p class="k rv" data-t="infoK">Lo que necesitas saber</p>
+    <h2 class="rv d1" data-t="infoT">Para que solo tengas que disfrutar</h2>
+    <div class="info" style="text-align:left">
+      <div class="card rv"><div class="ic"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="12" rx="3"/><path d="M3 11h18M7 17v2M17 17v2"/><circle cx="7.5" cy="14" r=".8"/><circle cx="16.5" cy="14" r=".8"/></svg></div><h3 data-t="busT">Autobuses</h3><p data-t="busP">Habrá autobuses para ir a la ceremonia y a la finca, y para volver a Valladolid. Dinos en la confirmación si lo vas a usar. Horarios y paradas, muy pronto aquí.</p></div>
+      <div class="card rv d1"><div class="ic"><svg viewBox="0 0 24 24"><path d="M3 20V9l9-5 9 5v11"/><path d="M9 20v-6h6v6"/></svg></div><h3 data-t="aloT">Alojamiento</h3><p data-t="aloP">Si vienes de fuera, Castilla Termal Monasterio de Valbuena, al lado de la finca, ofrece un descuento a nuestros invitados (plazas limitadas: reservad pronto diciendo que venís a nuestra boda). Tel. 983 683 040.</p></div>
+      <div class="card rv d2"><div class="ic"><svg viewBox="0 0 24 24"><path d="M12 21s-7-4.5-9-9a5 5 0 0 1 9-3 5 5 0 0 1 9 3c-2 4.5-9 9-9 9z"/></svg></div><h3 data-t="menT">Menús especiales</h3><p data-t="menP">¿Alergias, intolerancias, vegetariano o menú infantil? Indícalo en la confirmación para cada persona y nos encargamos.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="band center no-std" id="regalo">
+  <div class="wrap rv">
+    <p class="k" data-t="regK">Regalo</p>
+    <h2 data-t="regT">Vuestra presencia es nuestro mejor regalo</h2>
+    <p class="lead" id="regP" data-t="regP">Si además queréis tener un detalle con nosotros, aquí os dejaremos nuestro número de cuenta.</p>
+    <div id="ibanBox"></div>
+  </div>
+</section>
+
+<!-- RSVP -->
+<section id="rsvp" class="no-std">
+  <div class="wrap center">
+    <p class="k rv" data-t="rsvpK">Confirmación</p>
+    <h2 class="rv d1" data-t="rsvpT">¿Nos acompañas?</h2>
+    <p class="lead rv d2" id="rsvpLead"></p>
+  </div>
+  <div class="wrap"><form class="form rv" id="form" novalidate autocomplete="on"><div class="prog"><i id="prog"></i></div><div id="steps"></div></form></div>
+</section>
+
+<!-- Galería -->
+<section class="center" style="padding-bottom:40px">
+  <div class="wrap"><p class="k rv" data-t="galK">Nosotros</p><h2 class="rv d1 script" style="font-size:clamp(54px,10vw,90px);color:var(--td);font-weight:400">Lily &amp; Ramiro</h2></div>
+  <div class="strip" id="strip"><img src="img/galicia.jpg" alt="" loading="lazy"><img src="img/pedida.jpg" alt="" loading="lazy"><img src="img/jardin.jpg" alt="" loading="lazy"><img src="img/playa.jpg" alt="" loading="lazy"><img src="img/mirador.jpg" alt="" loading="lazy"></div>
+</section>
+
+<!-- FAQ -->
+<section id="faq" class="no-std" style="padding-top:40px">
+  <div class="wrap center"><p class="k rv" data-t="faqK">Preguntas</p><h2 class="rv d1" data-t="faqT">Por si acaso</h2></div>
+  <div class="wrap faq" id="faqList"></div>
+</section>
+
+<footer>
+  <div class="script">Lily &amp; Ramiro</div>
+  <p>18 · 09 · 2027 · Campaspero</p>
+  <div style="margin-top:28px"><button class="btn ghost" style="color:#fff;box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.6)" data-cal data-t="calendario">Añadir al calendario</button></div>
+</footer>
+<a class="btn fab no-std" id="fab" href="#rsvp" data-t="confirmar">Confirmar asistencia</a>
+
+<script>
+/* ======== Ajustes: cambiad aquí lo que haga falta ======== */
+const CFG={
+  sb:'https://lmaannkvmlatxurqkcwd.supabase.co',
+  key:'sb_publishable_ALevn_-urbwE4luA3-TMOQ_yrSjZeXH',
+  boda:'2027-09-18T13:00:00+02:00',
+  limite:{es:'el 1 de julio de 2027',en:'1 July 2027'},
+  iban:'', titular:''
+};
+/* ========================================================== */
+const T={
+es:{abrir:'Toca para abrir',para:'Para',nHist:'Historia',nDia:'El día',nInfo:'Info',nRsvp:'Confirmar',nosCasamos:'¡Nos casamos!',dias:'días',horas:'horas',min:'min',seg:'seg',confirmar:'Confirmar asistencia',calendario:'Añadir al calendario',
+stdT:'Reservad la fecha',stdP:'Nos casamos el 18 de septiembre de 2027 en Campaspero y queremos que estéis. La invitación formal, con todos los detalles, llegará más adelante.',
+histK:'Nuestra historia',histT:'Cómo llegamos hasta aquí',c1:'Donde todo empezó',h1:'Dos Erasmus en Dortmund',p1:'Una escapada a Ámsterdam, un 24 de marzo y una conversación que no se acabó nunca.',c2:'Siempre de viaje',y2:'Después',h2:'De Mallorca a Valladolid',p2:'Lily cambió el mar por la meseta y empezamos a construir nuestra vida juntos, con muchos kilómetros y planes por el camino.',c3:'¡Dijo que sí!',h3:'La pregunta',p3:'Un anillo, una pregunta y la respuesta más fácil del mundo.',c4:'Y ahora, vosotros',h4:'El gran día',p4:'Queremos celebrarlo rodeados de las personas que más queremos. Es decir: contigo.',
+diaK:'El gran día',diaT:'Sábado, 18 de septiembre de 2027',cer:'Ceremonia',cel:'Celebración',tras:'Después',finca:'Finca y bodega en la Ribera del Duero',llegar:'Cómo llegar',
+t1:'Ceremonia',t1s:'13:00 · Iglesia de Campaspero',t2:'Traslado a la finca',t2s:'Con autobús para quien lo necesite',t3:'Cóctel',t3s:'Entre viñedos y jardines',t4:'Comida',t4s:'Cocina de Castilla Termal',t5:'Música en directo',t5s:'Un concierto para empezar la fiesta',t6:'¡Fiesta!',t6s:'DJ, barra libre y a bailar',
+infoK:'Lo que necesitas saber',infoT:'Para que solo tengas que disfrutar',busT:'Autobuses',busP:'Habrá autobuses para ir a la ceremonia y a la finca, y para volver a Valladolid. Dinos en la confirmación si lo vas a usar. Horarios y paradas, muy pronto aquí.',aloT:'Alojamiento',aloP:'Si vienes de fuera, Castilla Termal Monasterio de Valbuena, al lado de la finca, ofrece un descuento a nuestros invitados (plazas limitadas: reservad pronto diciendo que venís a nuestra boda). Tel. 983 683 040.',menT:'Menús especiales',menP:'¿Alergias, intolerancias, vegetariano o menú infantil? Indícalo en la confirmación para cada persona y nos encargamos.',
+regK:'Regalo',regT:'Vuestra presencia es nuestro mejor regalo',regP:'Si además queréis tener un detalle con nosotros, aquí os dejaremos nuestro número de cuenta.',regP2:'Si además queréis tener un detalle con nosotros, este es nuestro número de cuenta:',copiar:'Copiar',copiado:'¡Copiado!',
+rsvpK:'Confirmación',rsvpT:'¿Nos acompañas?',rsvpL:'Cuéntanos antes de {d} si vienes. Te lleva un minuto.',galK:'Nosotros',faqK:'Preguntas',faqT:'Por si acaso',
+q0:'¿Vendrás a la boda?',si:'¡Allí estaré!',no:'No podré ir',tuNombre:'Tu nombre y apellidos',
+q1:'¿Quién viene contigo?',q1h:'Añade a tu acompañante o a los niños que vengan contigo.',tu:'Tú',acomp:'Acompañante',nino:'Niño/a (menor de 12)',addA:'+ Acompañante',addN:'+ Niño/a',nombre:'Nombre',soloTu:'Tu invitación es individual. Si crees que falta alguien, escríbenos en el último paso.',
+q2:'¿Qué menú para cada uno?',q2h:'Y cualquier alergia o intolerancia que debamos saber.',mNormal:'Normal',mVeg:'Vegetariano',mVegan:'Vegano',mGluten:'Sin gluten',mKid:'Infantil',alerg:'Alergias o intolerancias (opcional)',
+q3:'¿Cómo vas a ir?',q3h:'Así sabremos cuántos autobuses poner.',ida:'Ida',vll:'Autobús desde Valladolid',cmp:'Autobús desde Campaspero',cmpS:'De la iglesia a la finca',coche:'Voy por mi cuenta',vuelta:'Vuelta a Valladolid',pronto:'En el primer autobús',tarde:'En el último autobús',nobus:'Me vuelvo por mi cuenta',alo:'¿Necesitas alojamiento?',aloNo:'No, gracias',aloTer:'Me interesa Castilla Termal',aloInfo:'Necesito recomendaciones',
+q4:'Lo último',cancion:'Una canción que no puede faltar en la fiesta',mensaje:'Un mensaje para los novios',tel:'Teléfono',mail:'Email',contactoH:'Por si tenemos que avisarte de algo (horarios del autobús, etc.).',
+qNo:'¡Te echaremos de menos!',qNoH:'Si quieres, déjanos unas palabras.',
+q5:'Revisa y envía',enviar:'Enviar confirmación',enviando:'Enviando…',sig:'Siguiente',atras:'Atrás',
+rAsist:'Asistencia',rPers:'Personas',rBus:'Autobús',rAlo:'Alojamiento',rCan:'Canción',sí:'Sí',
+errNombre:'Escribe tu nombre, por favor.',errSel:'Elige una opción.',errNom2:'Falta el nombre de alguien.',errRed:'No se ha podido enviar. Revisa tu conexión e inténtalo otra vez.',
+okSi:'¡Gracias, {n}! Nos hace muchísima ilusión que vengas.',okNo:'Gracias por avisarnos, {n}. Te echaremos de menos.',okP:'Puedes cambiar tu respuesta cuando quieras desde este mismo móvil o con este enlace:',editar:'Cambiar mi respuesta',ya:'Ya nos has respondido. ¿Quieres cambiar algo?',
+f1q:'¿Hasta cuándo puedo confirmar?',f1a:'Nos ayudas mucho si nos lo dices antes de {d}.',f2q:'¿Puedo cambiar mi respuesta?',f2a:'Sí. Vuelve a esta web desde el mismo móvil (o con el enlace que te damos al confirmar) y cámbiala.',f3q:'¿Cómo llego a la finca?',f3a:'Habrá autobuses desde Campaspero y Valladolid. Si vas en coche, tienes la ubicación en «Cómo llegar».',f4q:'Tengo alergias o un menú especial',f4a:'Indícalo para cada persona en la confirmación. La cocina se adapta sin problema.',f5q:'Vengo de fuera, ¿dónde me alojo?',f5a:'Castilla Termal Monasterio de Valbuena, a 6 km de la finca, tiene descuento para invitados. Si necesitas más ideas, márcalo en la confirmación y te ayudamos.'},
+en:{abrir:'Tap to open',para:'For',nHist:'Our story',nDia:'The day',nInfo:'Info',nRsvp:'RSVP',nosCasamos:'We’re getting married!',dias:'days',horas:'hours',min:'min',seg:'sec',confirmar:'RSVP',calendario:'Add to calendar',
+stdT:'Save the date',stdP:'We’re getting married on 18 September 2027 in Campaspero, Spain, and we want you there. The formal invitation with all the details will follow.',
+histK:'Our story',histT:'How we got here',c1:'Where it all began',h1:'Two Erasmus students in Dortmund',p1:'A weekend in Amsterdam, a 24th of March and a conversation that never ended.',c2:'Always travelling',y2:'Then',h2:'From Mallorca to Valladolid',p2:'Lily swapped the sea for the Castilian plains and we started building our life together, with many miles and plans along the way.',c3:'She said yes!',h3:'The question',p3:'A ring, a question and the easiest answer in the world.',c4:'And now, you',h4:'The big day',p4:'We want to celebrate surrounded by the people we love most. That means you.',
+diaK:'The big day',diaT:'Saturday, 18 September 2027',cer:'Ceremony',cel:'Celebration',tras:'Afterwards',finca:'Estate and winery in the Ribera del Duero',llegar:'Directions',
+t1:'Ceremony',t1s:'1 pm · Campaspero church',t2:'Transfer to the estate',t2s:'Coaches for everyone who needs them',t3:'Cocktails',t3s:'Among vineyards and gardens',t4:'Lunch',t4s:'By Castilla Termal',t5:'Live music',t5s:'A concert to start the party',t6:'Party!',t6s:'DJ, open bar and dancing',
+infoK:'Good to know',infoT:'So all you have to do is enjoy',busT:'Coaches',busP:'There will be coaches to the ceremony and the estate, and back to Valladolid. Let us know in your RSVP if you’ll use them. Times and stops coming soon.',aloT:'Where to stay',aloP:'If you’re coming from afar, Castilla Termal Monasterio de Valbuena, next to the estate, offers our guests a discount (limited rooms: book early and mention our wedding). Tel. +34 983 683 040.',menT:'Special menus',menP:'Allergies, intolerances, vegetarian or kids’ menu? Tell us for each person in your RSVP and we’ll take care of it.',
+regK:'Gifts',regT:'Your presence is our best gift',regP:'If you’d also like to give us something, we’ll leave our bank details here.',regP2:'If you’d also like to give us something, these are our bank details:',copiar:'Copy',copiado:'Copied!',
+rsvpK:'RSVP',rsvpT:'Will you join us?',rsvpL:'Please let us know by {d}. It only takes a minute.',galK:'Us',faqK:'FAQ',faqT:'Just in case',
+q0:'Will you come to the wedding?',si:'I’ll be there!',no:'I can’t make it',tuNombre:'Your full name',
+q1:'Who’s coming with you?',q1h:'Add your partner or the children coming with you.',tu:'You',acomp:'Partner',nino:'Child (under 12)',addA:'+ Partner',addN:'+ Child',nombre:'Name',soloTu:'Your invitation is just for you. If you think someone’s missing, tell us in the last step.',
+q2:'Which menu for each person?',q2h:'And any allergy or intolerance we should know about.',mNormal:'Standard',mVeg:'Vegetarian',mVegan:'Vegan',mGluten:'Gluten-free',mKid:'Kids',alerg:'Allergies or intolerances (optional)',
+q3:'How are you getting there?',q3h:'So we know how many coaches to book.',ida:'Getting there',vll:'Coach from Valladolid',cmp:'Coach from Campaspero',cmpS:'From the church to the estate',coche:'On my own',vuelta:'Back to Valladolid',pronto:'On the first coach',tarde:'On the last coach',nobus:'On my own',alo:'Do you need accommodation?',aloNo:'No, thanks',aloTer:'I’m interested in Castilla Termal',aloInfo:'I’d like recommendations',
+q4:'Last bits',cancion:'A song that must be played at the party',mensaje:'A message for the couple',tel:'Phone',mail:'Email',contactoH:'In case we need to tell you something (coach times, etc.).',
+qNo:'We’ll miss you!',qNoH:'Leave us a few words if you like.',
+q5:'Check and send',enviar:'Send RSVP',enviando:'Sending…',sig:'Next',atras:'Back',
+rAsist:'Attending',rPers:'Guests',rBus:'Coach',rAlo:'Accommodation',rCan:'Song',sí:'Yes',
+errNombre:'Please enter your name.',errSel:'Please choose an option.',errNom2:'Someone’s name is missing.',errRed:'We couldn’t send it. Check your connection and try again.',
+okSi:'Thank you, {n}! We’re so happy you’re coming.',okNo:'Thanks for letting us know, {n}. We’ll miss you.',okP:'You can change your answer any time from this phone or with this link:',editar:'Change my answer',ya:'You’ve already replied. Want to change anything?',
+f1q:'When should I reply by?',f1a:'It really helps us if you reply by {d}.',f2q:'Can I change my answer?',f2a:'Yes. Come back to this site on the same phone (or use the link we give you after replying) and change it.',f3q:'How do I get to the estate?',f3a:'There will be coaches from Campaspero and Valladolid. If you drive, the location is under “Directions”.',f4q:'I have allergies or need a special menu',f4a:'Tell us for each person in your RSVP. The kitchen will adapt.',f5q:'I’m coming from afar. Where can I stay?',f5a:'Castilla Termal Monasterio de Valbuena, 6 km from the estate, has a discount for guests. If you need more ideas, tick it in your RSVP and we’ll help.'}};
+
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const ls={get:k=>{try{return localStorage.getItem(k)}catch(e){return null}},set:(k,v)=>{try{localStorage.setItem(k,v)}catch(e){}}};
+const qs=new URLSearchParams(location.search);
+function dec(s){try{s=s.replace(/-/g,'+').replace(/_/g,'/');return JSON.parse(decodeURIComponent(escape(atob(s))))}catch(e){return null}}
+let INV=qs.get('i')?dec(qs.get('i')):null;
+if(INV)ls.set('inv',JSON.stringify(INV));else{try{INV=JSON.parse(ls.get('inv')||'null')}catch(e){}}
+const STD=qs.has('std')||(INV&&INV.s===1&&!qs.has('inv'));
+if(STD)document.body.classList.add('std');
+let L=qs.get('lang')||(INV&&INV.l)||ls.get('lang')||((navigator.language||'es').startsWith('es')||(navigator.language||'').startsWith('ca')?'es':'en');
+const t=(k,v={})=>(T[L][k]??T.es[k]??k).replace(/\{(\w+)\}/g,(_,x)=>v[x]??'');
+const first=n=>String(n||'').trim().split(/\s+/)[0];
+
+function applyLang(){document.documentElement.lang=L;$$('[data-t]').forEach(e=>{e.textContent=t(e.dataset.t)});$$('.lang button').forEach(b=>b.classList.toggle('on',b.dataset.l===L));
+ const who=INV?[first(INV.n),INV.pn?first(INV.pn):''].filter(Boolean).join(L==='es'?' y ':' & '):'';
+ $('#envTo').innerHTML=who?`${t('para')} <b>${esc(who)}</b>`:(STD?'<b>Save the date</b>':'');
+ $('#hello').textContent=who?(L==='es'?`Querid${INV.pn?'os':'o/a'} ${who}:`:`Dear ${who},`):'';
+ $('#rsvpLead').textContent=t('rsvpL',{d:CFG.limite[L]});
+ $('#faqList').innerHTML=[1,2,3,4,5].map(i=>`<details class="rv in"><summary>${esc(t('f'+i+'q'))}</summary><p>${esc(t('f'+i+'a',{d:CFG.limite[L]}))}</p></details>`).join('');
+ renderIban();if(window.renderStep)renderStep()}
+$$('.lang button').forEach(b=>b.onclick=()=>{L=b.dataset.l;ls.set('lang',L);applyLang()});
+
+/* Sobre */
+const intro=$('#intro'),env=$('#env');
+if(qs.has('directo')||ls.get('abierto')&&!qs.get('i')){intro.classList.add('gone')}else document.body.style.overflow='hidden';
+env.onclick=()=>{env.classList.add('open');ls.set('abierto','1');setTimeout(()=>{intro.classList.add('gone');document.body.style.overflow='';burst(80)},1700)};
+
+/* Cuenta atrás */
+const target=new Date(CFG.boda).getTime();
+function tick(){let d=Math.max(0,target-Date.now());const D=Math.floor(d/864e5);d-=D*864e5;const H=Math.floor(d/36e5);d-=H*36e5;const M=Math.floor(d/6e4);d-=M*6e4;const S=Math.floor(d/1e3);
+ $('#cdD').textContent=D;$('#cdH').textContent=String(H).padStart(2,'0');$('#cdM').textContent=String(M).padStart(2,'0');$('#cdS').textContent=String(S).padStart(2,'0')}
+tick();setInterval(tick,1000);
+
+/* Scroll: nav, reveal, parallax, botón flotante */
+const nav=$('#nav'),fab=$('#fab'),hbg=$('#heroBg');
+function onScroll(){const y=scrollY;nav.classList.toggle('solid',y>innerHeight*.6);if(y<innerHeight*1.2)hbg.style.transform=`translateY(${y*.25}px) scale(1.08)`;
+ const r=$('#rsvp').getBoundingClientRect();fab.classList.toggle('show',y>innerHeight*.9&&!(r.top<innerHeight&&r.bottom>0))}
+addEventListener('scroll',onScroll,{passive:true});onScroll();
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.15});
+$$('.rv,.vine').forEach(e=>io.observe(e));
+$$('.vine path').forEach(p=>{try{p.style.setProperty('--l',Math.ceil(p.getTotalLength()))}catch(e){}});
+
+/* Calendario */
+const CAL={t:'Boda Lily & Ramiro',loc:'Iglesia de Santo Domingo de Guzmán, Campaspero (Valladolid)',d:'Ceremonia a las 13:00 en Campaspero y celebración en Dehesa de los Canónigos. '+location.href.split('?')[0]};
+function addCal(){const ua=navigator.userAgent;if(/iPhone|iPad|Macintosh/.test(ua)){const ics=['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//LR//Boda//ES','BEGIN:VEVENT','UID:boda-lily-ramiro-20270918','DTSTAMP:20261201T000000Z','DTSTART:20270918T110000Z','DTEND:20270918T230000Z','SUMMARY:'+CAL.t,'LOCATION:'+CAL.loc.replace(/,/g,'\\,'),'DESCRIPTION:'+CAL.d.replace(/,/g,'\\,'),'END:VEVENT','END:VCALENDAR'].join('\r\n');
+ const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([ics],{type:'text/calendar'}));a.download='boda-lily-ramiro.ics';a.click();return}
+ open('https://calendar.google.com/calendar/render?action=TEMPLATE&text='+encodeURIComponent(CAL.t)+'&dates=20270918T110000Z/20270918T230000Z&location='+encodeURIComponent(CAL.loc)+'&details='+encodeURIComponent(CAL.d),'_blank','noopener')}
+$$('[data-cal]').forEach(b=>b.onclick=addCal);
+
+/* Regalo */
+function renderIban(){const b=$('#ibanBox');if(!CFG.iban){b.innerHTML='';$('#regP').textContent=t('regP');return}
+ $('#regP').textContent=t('regP2');b.innerHTML=`<div class="iban"><span>${esc(CFG.iban)}${CFG.titular?'<br><small style="font-family:Jost;font-size:13px;letter-spacing:.1em;opacity:.8">'+esc(CFG.titular)+'</small>':''}</span><button class="btn sm" id="cpI">${esc(t('copiar'))}</button></div>`;
+ $('#cpI').onclick=()=>{navigator.clipboard?.writeText(CFG.iban.replace(/\s/g,'')).then(()=>toast(t('copiado')))}}
+function toast(m){const e=$('#toast');e.textContent=m;e.classList.add('on');clearTimeout(toast.t);toast.t=setTimeout(()=>e.classList.remove('on'),2200)}
+
+/* ======== Confirmación ======== */
+const maxA=INV?Math.max(0,INV.p||0):3;
+let R={asiste:null,nombre:INV?INV.n:'',personas:[],bus:'',bus_vuelta:'',alojamiento:'',cancion:'',mensaje:'',email:'',telefono:''};
+let step=0,TOKEN=qs.get('r')||ls.get('rsvp_token')||'',DONE=false,busy=false,errMsg='';
+function initPersonas(){if(R.personas.length)return;R.personas=[{nombre:R.nombre,tipo:'adulto',menu:'normal',alergias:''}];if(INV&&INV.p>0&&INV.pn)R.personas.push({nombre:INV.pn,tipo:'adulto',menu:'normal',alergias:''})}
+const seqYes=['asist','pers','menu','bus','extra','rev'],seqNo=['asist','nomsg','rev'];
+const seq=()=>R.asiste===false?seqNo:seqYes;
+const opt=(name,val,label,cur,emo='',sub='')=>`<label class="opt"><input type="radio" name="${name}" value="${val}"${cur===val?' checked':''}><span>${emo?`<em>${emo}</em>`:''}<div>${esc(label)}${sub?`<small>${esc(sub)}</small>`:''}</div></span></label>`;
+const MENUS=[['normal','mNormal'],['vegetariano','mVeg'],['vegano','mVegan'],['sin_gluten','mGluten'],['infantil','mKid']];
+function stepHTML(id){
+ if(id==='asist')return `<h3 class="q">${t('q0')}</h3><div class="opts two big">${opt('asiste','si',t('si'),R.asiste===true?'si':R.asiste===false?'no':'','🥂')}${opt('asiste','no',t('no'),R.asiste===false?'no':R.asiste===true?'si':'','💌')}</div><label class="f">${t('tuNombre')}<input type="text" id="fNombre" value="${esc(R.nombre)}" autocomplete="name" maxlength="120"></label>`;
+ if(id==='pers'){const ad=R.personas.filter((p,i)=>i>0&&p.tipo==='adulto').length;
+  return `<h3 class="q">${t('q1')}</h3><p class="hint">${maxA||!INV?t('q1h'):t('soloTu')}</p>`+R.personas.map((p,i)=>`<div class="pp"><div class="h"><b>${i===0?t('tu'):p.tipo==='nino'?t('nino'):t('acomp')}</b>${i?`<button type="button" class="x" data-del="${i}" aria-label="Quitar">×</button>`:''}</div>${i===0?`<div>${esc(R.nombre)}</div>`:`<input type="text" data-pn="${i}" value="${esc(p.nombre)}" placeholder="${t('nombre')}" maxlength="80">`}</div>`).join('')
+  +`<div class="chips">${ad<maxA?`<button type="button" class="chip" data-add="adulto">${t('addA')}</button>`:''}<button type="button" class="chip" data-add="nino">${t('addN')}</button></div>`}
+ if(id==='menu')return `<h3 class="q">${t('q2')}</h3><p class="hint">${t('q2h')}</p>`+R.personas.map((p,i)=>`<div class="pp"><div class="h"><b>${esc(p.nombre||t('nombre'))}</b></div><div class="chips">${MENUS.filter(m=>m[0]!=='infantil'||p.tipo==='nino').map(m=>`<button type="button" class="chip${p.menu===m[0]?' on':''}" data-menu="${i}" data-v="${m[0]}">${t(m[1])}</button>`).join('')}</div><input type="text" data-al="${i}" value="${esc(p.alergias)}" placeholder="${t('alerg')}" maxlength="200"></div>`).join('');
+ if(id==='bus')return `<h3 class="q">${t('q3')}</h3><p class="hint">${t('q3h')}</p><p class="k">${t('ida')}</p><div class="opts">${opt('bus','valladolid',t('vll'),R.bus,'🚌')}${opt('bus','campaspero',t('cmp'),R.bus,'⛪',t('cmpS'))}${opt('bus','no',t('coche'),R.bus,'🚗')}</div><p class="k">${t('vuelta')}</p><div class="opts">${opt('bv','primero',t('pronto'),R.bus_vuelta,'🌙')}${opt('bv','ultimo',t('tarde'),R.bus_vuelta,'💃')}${opt('bv','no',t('nobus'),R.bus_vuelta,'🚗')}</div><p class="k">${t('alo')}</p><div class="opts">${opt('alo','no',t('aloNo'),R.alojamiento,'🏠')}${opt('alo','castilla_termal',t('aloTer'),R.alojamiento,'♨️')}${opt('alo','recomendaciones',t('aloInfo'),R.alojamiento,'🗺️')}</div>`;
+ if(id==='extra')return `<h3 class="q">${t('q4')}</h3><label class="f">${t('cancion')}<input type="text" id="fCan" value="${esc(R.cancion)}" maxlength="200" placeholder="🎶"></label><label class="f">${t('mensaje')}<textarea id="fMsg" maxlength="1500">${esc(R.mensaje)}</textarea></label><p class="hint" style="margin:0">${t('contactoH')}</p><div class="opts two"><label class="f">${t('tel')}<input type="tel" id="fTel" value="${esc(R.telefono)}" autocomplete="tel" maxlength="40"></label><label class="f">${t('mail')}<input type="email" id="fMail" value="${esc(R.email)}" autocomplete="email" maxlength="160"></label></div>`;
+ if(id==='nomsg')return `<h3 class="q">${t('qNo')}</h3><p class="hint">${t('qNoH')}</p><label class="f">${t('mensaje')}<textarea id="fMsg" maxlength="1500">${esc(R.mensaje)}</textarea></label>`;
+ if(id==='rev'){const lab=(n,v)=>({valladolid:t('vll'),campaspero:t('cmp'),no:t('coche'),primero:t('pronto'),ultimo:t('tarde'),castilla_termal:t('aloTer'),recomendaciones:t('aloInfo')}[v]||'—');
+  const rows=[[t('rAsist'),R.asiste?t('si'):t('no')],[t('tuNombre'),R.nombre]];
+  if(R.asiste){rows.push([t('rPers'),R.personas.map(p=>`${p.nombre} · ${t(MENUS.find(m=>m[0]===p.menu)[1])}${p.alergias?' ('+p.alergias+')':''}`).join('\n')]);rows.push([t('rBus'),lab('b',R.bus)+' / '+(R.bus_vuelta==='no'?t('nobus'):lab('v',R.bus_vuelta))]);rows.push([t('rAlo'),R.alojamiento==='no'?t('aloNo'):lab('a',R.alojamiento)]);if(R.cancion)rows.push([t('rCan'),R.cancion])}
+  return `<h3 class="q">${t('q5')}</h3><div class="sum">${rows.map(r=>`<div><span>${esc(r[0])}</span><span style="white-space:pre-line">${esc(r[1])}</span></div>`).join('')}</div>`}
+}
+function renderStep(){const box=$('#steps');
+ if(DONE){$('#prog').style.width='100%';const n=first(R.nombre);const link=location.origin+location.pathname+'?r='+TOKEN;
+  box.innerHTML=`<div class="step on done"><div class="ring"><svg viewBox="0 0 48 48"><path d="M12 25l8 8 16-17"/></svg></div><h3 class="q">${esc(t(R.asiste?'okSi':'okNo',{n}))}</h3><p class="hint" style="margin:0">${t('okP')}</p><input type="text" readonly value="${esc(link)}" onclick="this.select()"><div class="nav-b"><button type="button" class="btn ghost" id="bEdit">${t('editar')}</button>${R.asiste?`<button type="button" class="btn" data-cal2>${t('calendario')}</button>`:''}</div></div>`;
+  $('#bEdit').onclick=()=>{DONE=false;step=0;renderStep()};const c=box.querySelector('[data-cal2]');if(c)c.onclick=addCal;return}
+ const S=seq(),id=S[step];$('#prog').style.width=((step)/(S.length))*100+'%';
+ box.innerHTML=`<div class="step on">${TOKEN&&step===0?`<p class="hint" style="margin:0;color:var(--t)">${t('ya')}</p>`:''}${stepHTML(id)}${errMsg?`<p class="err">${esc(errMsg)}</p>`:''}<div class="nav-b">${step>0?`<button type="button" class="btn ghost" id="bBack">${t('atras')}</button>`:''}<button type="button" class="btn" id="bNext"${busy?' disabled':''}>${id==='rev'?(busy?t('enviando'):t('enviar')):t('sig')}</button></div></div>`;
+ errMsg='';
+ $('#bNext').onclick=next;const b=$('#bBack');if(b)b.onclick=()=>{collect();step--;renderStep();scrollForm()};
+ box.querySelectorAll('input[type=radio]').forEach(r=>r.onchange=()=>{collect();if(r.name==='asiste'){R.asiste=r.value==='si'}});
+ box.querySelectorAll('[data-add]').forEach(x=>x.onclick=()=>{collect();R.personas.push({nombre:'',tipo:x.dataset.add,menu:x.dataset.add==='nino'?'infantil':'normal',alergias:''});renderStep();const i=box.querySelectorAll('[data-pn]');i[i.length-1]?.focus()});
+ box.querySelectorAll('[data-del]').forEach(x=>x.onclick=()=>{collect();R.personas.splice(+x.dataset.del,1);renderStep()});
+ box.querySelectorAll('[data-menu]').forEach(x=>x.onclick=()=>{collect();R.personas[+x.dataset.menu].menu=x.dataset.v;renderStep()});
+}
+window.renderStep=renderStep;
+function collect(){const v=id=>{const e=$('#'+id);return e?e.value.trim():null};
+ const n=v('fNombre');if(n!==null){R.nombre=n;if(R.personas[0])R.personas[0].nombre=n}
+ const a=$('input[name=asiste]:checked');if(a)R.asiste=a.value==='si';
+ $$('[data-pn]').forEach(e=>R.personas[+e.dataset.pn].nombre=e.value.trim());
+ $$('[data-al]').forEach(e=>R.personas[+e.dataset.al].alergias=e.value.trim());
+ const g=nm=>{const e=$(`input[name=${nm}]:checked`);return e?e.value:null};
+ if(g('bus')!==null)R.bus=g('bus');if(g('bv')!==null)R.bus_vuelta=g('bv');if(g('alo')!==null)R.alojamiento=g('alo');
+ [['fCan','cancion'],['fMsg','mensaje'],['fTel','telefono'],['fMail','email']].forEach(([i,k])=>{const x=v(i);if(x!==null)R[k]=x})}
+function scrollForm(){const f=$('#form').getBoundingClientRect();if(f.top<0||f.top>innerHeight*.4)scrollTo({top:scrollY+f.top-90,behavior:'smooth'})}
+async function next(){collect();const S=seq(),id=S[step];
+ if(id==='asist'){if(R.asiste===null){errMsg=t('errSel');return renderStep()}if(!R.nombre){errMsg=t('errNombre');return renderStep()}if(R.asiste)initPersonas();R.personas[0]&&(R.personas[0].nombre=R.nombre)}
+ if(id==='pers'&&R.personas.some(p=>!p.nombre)){errMsg=t('errNom2');return renderStep()}
+ if(id==='bus'&&(!R.bus||!R.bus_vuelta||!R.alojamiento)){errMsg=t('errSel');return renderStep()}
+ if(id==='rev')return send();
+ step++;renderStep();scrollForm()}
+async function rpc(fn,body){const r=await fetch(CFG.sb+'/rest/v1/rpc/'+fn,{method:'POST',headers:{'Content-Type':'application/json',apikey:CFG.key},body:JSON.stringify(body)});if(!r.ok)throw new Error(await r.text());return r.json()}
+async function send(){if(busy)return;busy=true;renderStep();
+ const d={...R,personas:R.asiste?R.personas:[],invitacion:INV?String(INV.g||''):'',idioma:L,token:TOKEN||undefined};
+ try{const res=await rpc('guardar_rsvp',{d});TOKEN=res.token;ls.set('rsvp_token',TOKEN);DONE=true;busy=false;renderStep();scrollForm();if(R.asiste)burst(160)}
+ catch(e){busy=false;errMsg=t('errRed');renderStep()}}
+async function loadPrev(){if(!TOKEN)return;try{const r=await rpc('ver_rsvp',{t:TOKEN});if(r&&r.nombre){R={asiste:r.asiste,nombre:r.nombre,personas:r.personas||[],bus:r.bus||'',bus_vuelta:r.bus_vuelta||'',alojamiento:r.alojamiento||'',cancion:r.cancion||'',mensaje:r.mensaje||'',email:r.email||'',telefono:r.telefono||''};ls.set('rsvp_token',TOKEN);DONE=true;renderStep()}else{TOKEN=''}}catch(e){}}
+
+/* Confeti */
+const cv=$('#confetti'),cx=cv.getContext('2d');let parts=[],raf=0;
+function burst(n){if(matchMedia('(prefers-reduced-motion: reduce)').matches)return;cv.width=innerWidth*devicePixelRatio;cv.height=innerHeight*devicePixelRatio;const C=['#b4532f','#d0805c','#c49a5a','#7f8f6e','#f3d6c6','#ffffff'];
+ for(let i=0;i<n;i++)parts.push({x:innerWidth/2+(Math.random()-.5)*innerWidth*.6,y:innerHeight*.35,vx:(Math.random()-.5)*9,vy:-Math.random()*11-4,s:Math.random()*7+4,r:Math.random()*6,vr:(Math.random()-.5)*.3,c:C[i%C.length],l:0});
+ if(!raf)loop()}
+function loop(){cx.setTransform(devicePixelRatio,0,0,devicePixelRatio,0,0);cx.clearRect(0,0,innerWidth,innerHeight);parts.forEach(p=>{p.vy+=.28;p.vx*=.99;p.x+=p.vx;p.y+=p.vy;p.r+=p.vr;p.l++;cx.save();cx.translate(p.x,p.y);cx.rotate(p.r);cx.fillStyle=p.c;cx.fillRect(-p.s/2,-p.s/4,p.s,p.s/2);cx.restore()});parts=parts.filter(p=>p.y<innerHeight+40&&p.l<400);raf=parts.length?requestAnimationFrame(loop):0;if(!raf)cx.clearRect(0,0,innerWidth,innerHeight)}
+
+applyLang();renderStep();loadPrev();
+</script>
+</body>
+</html>
