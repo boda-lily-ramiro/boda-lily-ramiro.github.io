@@ -194,6 +194,13 @@ footer .names2{font-style:italic;font-size:38px;margin-top:6px}
 .toast.on{opacity:1;transform:translate(-50%,0)}
 #confetti{position:fixed;inset:0;pointer-events:none;z-index:95;width:100%;height:100%}
 .std .no-std{display:none!important}
+.std main>:not(#std){display:none!important}
+#std{min-height:100vh;min-height:100svh;display:flex;align-items:center;padding:56px 0}
+#std .wrap{width:100%}
+#std .names{margin:22px 0 4px}
+#std .date{margin:26px 0 10px}
+#std .orn{width:64px;height:1px;background:var(--line);margin:30px auto}
+#std .later{font-size:24px;margin-top:4px}
 body:not(.std) .only-std{display:none!important}
 @media (max-width:420px){body{font-size:18px}.names{font-size:72px}h2.script{font-size:40px}.cd b{font-size:46px}.caps{font-size:14px;letter-spacing:.24em}}
 @media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}.flap,.seal{transition:none}}
@@ -223,6 +230,16 @@ body:not(.std) .only-std{display:none!important}
 <div class="lang"><button data-l="es">ES</button><button data-l="en">EN</button></div>
 
 <main>
+<section id="std" class="only-std"><div class="wrap">
+  <p class="caps sub nm n1" style="margin-bottom:0">Save the date</p>
+  <div class="names script"><span class="nm n1">Lily</span><span class="amp nm n2">&amp;</span><span class="nm n3">Ramiro</span></div>
+  <p class="date script nm n4" data-t="fecha"></p>
+  <p class="caps nm n4">Iglesia de Santo Domingo de Guzmán</p>
+  <p class="nm n4">Campaspero (Valladolid) · <span data-t="stdHora"></span></p>
+  <div class="orn nm n5"></div>
+  <p class="it later nm n5" data-t="stdLuego"></p>
+</div></section>
+
 <section id="top"><div class="wrap">
   <p class="hello" id="hello"></p>
   <h1 class="script hw" style="font-size:52px" data-t="nosCasamos">¡Nos casamos!</h1>
@@ -383,7 +400,7 @@ const ICONS={
 const HEART='<svg viewBox="0 0 12 12"><path d="M6 10.5C2.5 8 1 6.2 1 4.3 1 2.9 2.1 1.8 3.4 1.8c1.1 0 2 .7 2.6 1.6.6-.9 1.5-1.6 2.6-1.6C9.9 1.8 11 2.9 11 4.3c0 1.9-1.5 3.7-5 6.2z" fill="#8a3b22"/></svg>';
 const PROG=[['12:30','llegada'],['13:00','iglesia'],['14:30','coctel'],['16:00','comida'],['18:30','musica'],['20:00','fiesta']];
 const T={
-es:{abrir:'Toca para abrir',para:'Para',nosCasamos:'¡Nos casamos!',intro:'Con toda la ilusión del mundo, queremos compartir este día tan especial con vosotros. Después de tantos viajes y aventuras juntos, estamos listos para dar el siguiente paso, y no imaginamos hacerlo sin las personas que más queremos cerca.',fecha:'Sábado, 18 de septiembre de 2027',confirmaTu:'Confirma tu asistencia',
+es:{abrir:'Toca para abrir',para:'Para',nosCasamos:'¡Nos casamos!',intro:'Con toda la ilusión del mundo, queremos compartir este día tan especial con vosotros. Después de tantos viajes y aventuras juntos, estamos listos para dar el siguiente paso, y no imaginamos hacerlo sin las personas que más queremos cerca.',fecha:'Sábado, 18 de septiembre de 2027',stdHora:'13:00 h',stdLuego:'La invitación llegará más adelante',confirmaTu:'Confirma tu asistencia',
 cdT:'Cuenta atrás',cdS:'Hasta el gran día',dias:'Días',horas:'Horas',min:'Minutos',seg:'Segundos',calendario:'Añadir al calendario',
 vino1:'Reserva el día…',vino2:'¡nosotros ponemos el vino!',
 lugarT:'El lugar',lugarS:'Donde tendrá lugar la celebración',cer:'Ceremonia',cel:'Celebración',mapa:'Ver en el mapa',
@@ -407,7 +424,7 @@ rAsist:'Asistencia',rPers:'Personas',rBus:'Autobús',rCan:'Canción',
 errNombre:'Escribe tu nombre, por favor.',errSel:'Elige una opción.',errNom2:'Falta el nombre de alguien.',errRed:'No se ha podido enviar. Revisa tu conexión e inténtalo otra vez.',
 okSi:'¡Gracias, {n}! Nos hace muchísima ilusión que vengas.',okNo:'Gracias por avisarnos, {n}. Te echaremos de menos.',okP:'Puedes cambiar tu respuesta cuando quieras desde este mismo móvil o con este enlace:',editar:'Cambiar mi respuesta',ya:'Ya nos has respondido. ¿Quieres cambiar algo?',
 f1q:'¿Hasta cuándo puedo confirmar?',f1a:'Nos ayudas mucho si nos lo dices antes del {d}.',f2q:'¿Puedo cambiar mi respuesta?',f2a:'Sí. Vuelve a esta web desde el mismo móvil (o con el enlace que te damos al confirmar) y cámbiala.',f3q:'¿Cómo llego a la iglesia y a la finca?',f3a:'Habrá autobús desde Plaza Poniente (Valladolid) a las 11.30h, con vuelta a las 21.00h y a las 00.00h. Márcalo al confirmar y te guardamos plaza. Si vas en coche, tienes las ubicaciones en «El lugar».',f4q:'Tengo alergias o necesito un menú especial',f4a:'Indícalo para cada persona al confirmar. La cocina se adapta sin problema.',f5q:'¿Qué me pongo?',f5a:'Cóctel clásico: elegante, cómodo y pensado para un día largo entre jardines y viñedos.'},
-en:{abrir:'Tap to open',para:'For',nosCasamos:'We’re getting married!',intro:'With all the excitement in the world, we want to share this special day with you. After so many trips and adventures together, we’re ready for the next step, and we can’t imagine it without the people we love most.',fecha:'Saturday, 18 September 2027',confirmaTu:'RSVP',
+en:{abrir:'Tap to open',para:'For',nosCasamos:'We’re getting married!',intro:'With all the excitement in the world, we want to share this special day with you. After so many trips and adventures together, we’re ready for the next step, and we can’t imagine it without the people we love most.',fecha:'Saturday, 18 September 2027',stdHora:'1 pm',stdLuego:'The invitation will follow',confirmaTu:'RSVP',
 cdT:'Countdown',cdS:'To the big day',dias:'Days',horas:'Hours',min:'Minutes',seg:'Seconds',calendario:'Add to calendar',
 vino1:'Save the day…',vino2:'we’ll bring the wine!',
 lugarT:'The venues',lugarS:'Where we’ll celebrate',cer:'Ceremony',cel:'Celebration',mapa:'View on map',
