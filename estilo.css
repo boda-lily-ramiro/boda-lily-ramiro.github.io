@@ -5,9 +5,9 @@
 @font-face{font-family:'Inter';font-weight:500;src:url(fonts/inter-500.woff2) format('woff2');font-display:swap}
 @font-face{font-family:'Inter';font-weight:600;src:url(fonts/inter-600.woff2) format('woff2');font-display:swap}
 :root{
- --paper:#f4f0ea;--card:#f8f5f0;--rose:#c48b88;--rose2:#ae6f6e;--roseL:#e6c9c4;
- --wine:#7a2a32;--wined:#5c1a24;--olive:#b2ab7a;--oliveD:#7f7a4c;--cream:#fbf7f1;
- --line:rgba(122,42,50,.32);
+ --paper:#f5f1e8;--card:#f9f6ee;--rose:#c26a45;--rose2:#a9552f;--roseL:#efd3bf;
+ --wine:#5e2a24;--wined:#44201b;--olive:#9fb084;--oliveD:#6f8a5c;--cream:#fbf7f1;
+ --line:rgba(94,42,36,.3);
  --sans:'Inter',system-ui,-apple-system,'Segoe UI',sans-serif;--disp:'Pincel','Inter',sans-serif;
  --noise:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .45 0 0 0 0 .35 0 0 0 0 .3 0 0 0 .09 0'/%3E%3C/filter%3E%3Crect width='200' height='200' filter='url(%23n)'/%3E%3C/svg%3E")
 }
@@ -64,7 +64,7 @@ h2.disp{font-size:52px;margin-bottom:10px}
 .fotos{background:var(--olive) var(--noise);padding:60px 0 70px;position:relative;overflow:hidden}
 .fotos:before,.fotos:after{content:"";position:absolute;border-radius:50% 46% 52% 44%;background:rgba(127,122,76,.32);z-index:0}
 .fotos:before{width:300px;height:240px;left:-110px;top:120px;transform:rotate(-18deg)}
-.fotos:after{width:260px;height:300px;right:-120px;top:20px;transform:rotate(24deg);background:rgba(196,139,136,.35)}
+.fotos:after{width:260px;height:300px;right:-120px;top:20px;transform:rotate(24deg);background:rgba(194,106,69,.3)}
 .pols{position:relative;height:330px;max-width:380px;margin:0 auto;z-index:1}
 .pol{position:absolute;background:#fff;padding:9px 9px 34px;box-shadow:0 10px 24px rgba(50,40,20,.25)}
 .pol img{width:100%;height:100%;object-fit:cover}
@@ -85,7 +85,7 @@ h2.disp{font-size:52px;margin-bottom:10px}
 .vcard p{font-size:15px;margin-bottom:20px}
 /* Rayas rosas pintadas */
 .stripes{background:
- repeating-linear-gradient(90deg,transparent 0 9%,rgba(122,42,50,.55) 9% 13.5%,transparent 13.5% 25%),var(--rose) var(--noise);padding:90px 0;position:relative}
+ repeating-linear-gradient(90deg,transparent 0 9%,rgba(111,138,92,.55) 9% 13.5%,transparent 13.5% 25%),var(--olive) var(--noise);padding:90px 0;position:relative}
 .stripes:before{content:"";position:absolute;inset:0;background:var(--noise);opacity:.9;pointer-events:none}
 .paper-card{position:relative;background:var(--card) var(--noise);max-width:420px;margin:0 auto;padding:54px 30px 48px;box-shadow:0 8px 26px rgba(60,20,20,.2)}
 /* Acordeones con + */
