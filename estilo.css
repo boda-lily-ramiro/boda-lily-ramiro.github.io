@@ -46,7 +46,7 @@ h2.disp{font-size:52px;margin-bottom:10px}
 .stage .wrap{position:relative;z-index:2;padding:0 78px;max-width:640px}
 .valance{position:absolute;left:0;right:0;top:0;width:100%;height:150px;z-index:3;pointer-events:none}
 .roseta{position:absolute;top:0;width:72px;height:72px;z-index:4;pointer-events:none;transition:transform 1.6s ease}.roseta.l{left:-8px}.roseta.r{right:-8px}
-.mesa-w{width:min(330px,calc(100% + 56px));margin:10px 0 0 50%;translate:-50% 0}.mesa{width:100%;height:auto;overflow:visible}
+.mesa-w{width:min(380px,calc(100% + 80px));margin:10px 0 0 50%;translate:-50% 0}.mesa{width:100%;height:auto;overflow:visible}
 .curtain{position:absolute;top:12px;bottom:0;width:96px;height:calc(100% - 12px);z-index:1;pointer-events:none}
 .curtain.l{left:-8px}.curtain.r{right:-8px;transform:scaleX(-1)}
 @media(min-width:640px){.curtain{width:170px}.stage .wrap{padding:0 150px}}
