@@ -3,6 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amatic+SC:wght@700&display=swap" rel="stylesheet">
 <title>Save the date · Lily & Ramiro · 18 · 09 · 2027</title>
 <meta name="description" content="Lily y Ramiro se casan el 18 de septiembre de 2027 en Campaspero (Valladolid). ¡Guarda la fecha!">
 <meta property="og:title" content="Save the date · Lily & Ramiro">
@@ -28,20 +30,36 @@
 .hotel .big{font-family:var(--disp);text-transform:uppercase;font-size:34px;line-height:1.05;-webkit-text-stroke:.4px currentColor}
 .hotel .zona{font-size:13px;letter-spacing:.18em;text-transform:uppercase;opacity:.8;margin:4px 0 8px}
 .hotel .nota{font-size:15px;margin-top:6px}
+
+.hlist{background:var(--card);border-radius:20px;padding:4px 18px;margin-top:14px;box-shadow:0 4px 16px rgba(80,40,30,.08);text-align:left}
+#hoteles .hotel{background:none;box-shadow:none;border-radius:0;margin:0;padding:14px 0;border-top:1px solid rgba(120,60,40,.15)}
+#hoteles .hotel:first-child{border-top:0}
+.hh{display:flex;justify-content:space-between;align-items:baseline;gap:8px}
+.hh b{font-family:var(--disp);font-weight:400;text-transform:uppercase;font-size:24px;line-height:1.05;-webkit-text-stroke:.3px currentColor}
+.hh span{font-size:11px;letter-spacing:.14em;text-transform:uppercase;opacity:.7;white-space:nowrap}
+.hotel .of{font-size:15px;margin:2px 0 6px}
+.hotel .fr{font-size:13.5px;font-style:italic;margin:0 0 6px;opacity:.9}
+.hotel .chip{display:inline-flex;gap:6px;align-items:baseline;border:1px dashed var(--rose2);border-radius:999px;padding:4px 12px;font-size:13px;margin:0 0 6px;background:transparent;color:inherit}
+.hotel .chip.pend{font-style:italic;opacity:.8}.hotel .chip b{letter-spacing:.08em}.hotel .chip i{font-style:normal;text-decoration:underline;font-size:12px;opacity:.8}
+.hotel .lk{font-size:13px;margin:0}.hotel .lk a{color:inherit;text-decoration:underline;text-underline-offset:3px}
+.code.frase{flex-direction:column;text-align:center;line-height:1.5}.code.frase b{letter-spacing:.02em}
+.hotel .btns{display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
 .code{display:inline-flex;align-items:center;gap:12px;border:1px dashed var(--wine);border-radius:999px;padding:8px 8px 8px 18px;margin:16px 0 18px;font-size:14px}
 .code b{letter-spacing:.12em;font-size:16px}
 .code button{background:var(--rose);color:var(--cream);border-radius:999px;padding:6px 14px;font-size:12px;letter-spacing:.1em;text-transform:uppercase}
 .btns{display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
 /* Ajustes save the date (dic 2026) */
-#std .kicker{font-family:var(--disp);font-weight:400;font-size:46px;letter-spacing:.04em;line-height:1;-webkit-text-stroke:.5px currentColor}
+#std .kicker{font-family:'Amatic SC',var(--disp);font-weight:700;font-size:min(86px,20vw);white-space:nowrap;letter-spacing:.03em;line-height:1;text-transform:none;-webkit-text-stroke:0}
 .sep{width:120px;height:0;border:0;border-top:1px solid var(--rose2);opacity:.7;margin:18px auto 0}
 #std .names{margin:16px 0 4px}
 .amp{font-family:Georgia,'Times New Roman',serif!important;font-style:italic;font-weight:400;-webkit-text-stroke:0;text-transform:none;color:var(--rose2)}
 .names .y{display:block;font-size:.5em;line-height:1;margin:.02em 0 .06em}
-.datecard .disp .amp{font-size:.7em;margin:0 .08em}
+.names .amp{font-family:var(--disp)!important;font-style:normal;-webkit-text-stroke:.6px currentColor;color:inherit;font-size:1.05em;line-height:.85;margin:.02em 0}
+.datecard .disp .amp{font-family:var(--disp)!important;font-style:normal;-webkit-text-stroke:.6px currentColor;color:inherit;font-size:1.6em;line-height:0;vertical-align:-.08em;margin:0 .08em}
 #std .date-s,#std .later,.pl{font-family:var(--disp);font-weight:400;text-transform:uppercase;letter-spacing:.03em;line-height:1.1;-webkit-text-stroke:.4px currentColor;max-width:340px;margin-left:auto;margin-right:auto}
 #std .date-s,#std .later{font-size:30px}
-#std .date-s{color:var(--rose2);margin-top:20px;white-space:pre-line}
+#std .date-s{color:var(--rose2);margin-top:36px;white-space:pre-line}
+#std .mesa-w{margin-top:34px!important}
 #std .later{color:var(--rose2)}
 .place-l{margin-top:16px}
 .place-l .ico{width:42px;height:42px;margin:0 auto 8px;color:var(--wine)}
@@ -51,10 +69,11 @@
 #std .date-s,#std .later{text-wrap:balance}
 .place-l .pl.b{font-size:22px;margin-top:6px;opacity:.9}
 .calTop{margin-top:22px}
-.band{padding:14px 0 12px}
-.cd{max-width:300px}
-.cd b{font-family:var(--disp);font-size:30px;line-height:1.05;-webkit-text-stroke:.4px currentColor}
-.cd span{font-size:9px}
+.band{padding:20px 0 16px}
+.cd{max-width:360px}
+.cd b{font-family:var(--disp);font-size:clamp(38px,11.5vw,50px);line-height:1.05;-webkit-text-stroke:.5px currentColor}
+.cd span{font-size:11px}
+.pols{height:345px}.fotos{padding-top:14px;padding-bottom:44px}.pol.a{left:-10px}.pol.b{right:-10px;top:104px}
 .datecard{padding:30px 24px 30px}
 .datecard .m,.datecard .w,.datecard .d{font-family:var(--disp);font-weight:400;text-transform:uppercase;letter-spacing:.04em;-webkit-text-stroke:.4px currentColor;line-height:1.05}
 .datecard .m,.datecard .w{font-size:24px;color:var(--rose2);margin:0}
@@ -72,11 +91,9 @@
   <p class="kicker nm n1">Save the date</p>
   <hr class="sep nm n1">
   <div class="names disp nm n2"><span>Lily</span><span class="y amp">&amp;</span><span>Ramiro</span></div>
-  <p class="date-s nm n3" data-t="fecha">Sábado
-18 de septiembre de 2027</p>
+  <p class="date-s nm n3" data-t="fecha">18 de septiembre de 2027</p>
   <div class="mesa-w nm n4"><img class="mesa" src="../img/carrito.png?v=1" width="479" height="457" alt="Carrito con flores, vino y ensaimadas"></div>
   <div class="place-l nm n4"><svg class="ico" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M24 3v8M20.5 6.5h7"/><path d="M17 22l7-11 7 11"/><path d="M17 22v23h14V22"/><path d="M8 45V30l9-6M40 45V30l-9-6"/><path d="M21 45v-6a3 3 0 0 1 6 0v6"/><circle cx="24" cy="28" r="2.2"/><path d="M5 45h38"/><path d="M11 36v3M37 36v3"/></svg><span class="pl a">Iglesia de Santo Domingo de Guzmán</span><span class="pl b">Campaspero (Valladolid) · <span data-t="hora">13:00 h</span></span></div>
-  <p class="later nm n5" data-t="luego">La invitación llegará más adelante</p>
   <div class="calTop nm n6"><button class="pill small line" data-cal><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3.5" y="5" width="17" height="15" rx="2.5"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg><span data-t="cal">Añadir a mi calendario</span></button></div>
 </div>
 </section>
@@ -84,7 +101,7 @@
 <div class="band"><div class="cd"><div><b id="cdD">0</b><span data-t="dias">Días</span></div><div><b id="cdH">00</b><span data-t="horas">Horas</span></div><div><b id="cdM">00</b><span data-t="min">Minutos</span></div><div><b id="cdS">00</b><span data-t="seg">Segundos</span></div></div></div>
 
 <section class="fotos"><div class="wrap">
-  <div class="pols rv"><div class="pol a"><img src="../img/pedida.jpg" alt="Lily y Ramiro" loading="lazy"></div><div class="pol b"><img src="../img/portada.jpg?v=3" alt="Lily y Ramiro" loading="lazy" style="object-position:30% 50%"></div></div>
+  <div class="pols rv"><div class="pol a"><img src="../img/portada.jpg?v=3" alt="Lily y Ramiro" loading="lazy" style="object-position:30% 50%"></div><div class="pol b"><img src="../img/pedida.jpg" alt="Lily y Ramiro" loading="lazy"></div></div>
   <div class="datecard rv">
     <p class="m" data-t="mes">Septiembre 2027</p>
     <p class="d">18</p>
@@ -139,7 +156,7 @@
 <path d="M95 18 L94 14 M105 18 L106 14" stroke-width="0.5" stroke-opacity=".6"/>
 </g></svg>
 </div>
-  <p class="disp" data-t="pie">¡Guarda la fecha!</p>
+  <p class="disp" data-t="pie">¡Contamos contigo!</p>
   <p class="caps">Lily &amp; Ramiro</p>
   <p class="caps">18 · 09 · 2027</p>
 </div></footer>
@@ -151,10 +168,14 @@
    {nombre:'Hotel Ejemplo', zona:{es:'Peñafiel · a 15 min de la finca',en:'Peñafiel · 15 min from the venue'}, direccion:'Calle Mayor 1, Peñafiel', codigo:'BODALR27', web:'https://...', nota:{es:'10 % de descuento hasta el 1 de junio',en:'10% off until 1 June'}},
 */
 const HOTELES=[
+  {nombre:'Hotel Imperial', zona:{es:'Plaza Mayor',en:'Plaza Mayor'}, direccion:'Calle del Peso 4, Valladolid', tel:'983 330 300', oferta:{es:'135 €/noche · reservar antes del 29/08',en:'€135/night · book by 29 Aug'}, frase:{es:'Llama y di que vas a la boda de Lily y Ramiro',en:"Call and say you're a guest at Lily and Ramiro's wedding"}},
+  {nombre:'Hotel Colón Plaza', zona:{es:'Campo Grande',en:'Campo Grande'}, direccion:'Acera de Recoletos 21, Valladolid', tel:'983 046 804', oferta:{es:'10 % de descuento',en:'10% off'}, codigo:'BODAS2027'},
+  {nombre:'Hotel Barceló Valladolid', zona:{es:'Plaza de Colón',en:'Plaza de Colón'}, direccion:'Calle Gamazo 16, Valladolid', tel:'983 307 000', web:'https://www.barcelo.com', oferta:{es:'5 % de descuento',en:'5% off'}, codigo:'INVITADOSB27'},
+  {nombre:'Eurostars Valladolid', zona:{es:'Centro histórico',en:'Old town'}, direccion:'Calle Constitución 2, Valladolid', tel:'983 044 035', oferta:{es:'15 % de descuento',en:'15% off'}, codigoPend:true},
 ];
 const T={
-es:{fecha:'Sábado\n18 de septiembre de 2027',hora:'13:00 h',luego:'La invitación llegará más adelante',dias:'Días',horas:'Horas',min:'Minutos',seg:'Segundos',mes:'Septiembre 2027',dia:'Sábado',cal:'Añadir a mi calendario',aT:'Alojamiento',aP:'Algunos hoteles para que podáis reservar con tiempo.',pronto:'Estamos cerrando precios especiales con varios hoteles de la zona. Muy pronto los tendréis aquí, con su código de descuento.',aCod:'Código',copiar:'Copiar',copiado:'¡Copiado!',mapa:'¿Cómo llegar?',reservar:'Reservar',pie:'¡Guarda la fecha!'},
-en:{fecha:'Saturday\n18 September 2027',hora:'1 pm',luego:'The invitation will follow',dias:'Days',horas:'Hours',min:'Minutes',seg:'Seconds',mes:'September 2027',dia:'Saturday',cal:'Add to my calendar',aT:'Where to stay',aP:'A few hotels so you can book early.',pronto:'We’re arranging special rates with a few hotels nearby. They’ll be here very soon, with their discount codes.',aCod:'Code',copiar:'Copy',copiado:'Copied!',mapa:'Directions',reservar:'Book',pie:'Save the date!'}};
+es:{fecha:'18 de septiembre de 2027',hora:'13:00 h',luego:'La invitación llegará más adelante',dias:'Días',horas:'Horas',min:'Minutos',seg:'Segundos',mes:'Septiembre 2027',dia:'Sábado',cal:'Añadir a mi calendario',aT:'Alojamiento',aP:'Algunos hoteles para que podáis reservar con tiempo.',pronto:'Estamos cerrando precios especiales con varios hoteles de la zona. Muy pronto los tendréis aquí, con su código de descuento.',aCod:'Código',aDi:'Al llamar, di',aLlamar:'Llamar',aMapa:'Mapa',aPend:'Código disponible muy pronto',copiar:'Copiar',copiado:'¡Copiado!',mapa:'¿Cómo llegar?',reservar:'Reservar',pie:'¡Contamos contigo!'},
+en:{fecha:'18 September 2027',hora:'1 pm',luego:'The invitation will follow',dias:'Days',horas:'Hours',min:'Minutes',seg:'Seconds',mes:'September 2027',dia:'Saturday',cal:'Add to my calendar',aT:'Where to stay',aP:'A few hotels so you can book early.',pronto:'We’re arranging special rates with a few hotels nearby. They’ll be here very soon, with their discount codes.',aCod:'Code',aDi:'When calling, say',aLlamar:'Call',aMapa:'Map',aPend:'Code coming soon',copiar:'Copy',copiado:'Copied!',mapa:'Directions',reservar:'Book',pie:'We hope to see you there!'}};
 const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
 const ls={get:k=>{try{return localStorage.getItem(k)}catch(e){return null}},set:(k,v)=>{try{localStorage.setItem(k,v)}catch(e){}}};
 let L=new URLSearchParams(location.search).get('lang')||ls.get('lang')||((navigator.language||'es').startsWith('es')||(navigator.language||'').startsWith('ca')?'es':'en');if(!T[L])L='es';
@@ -162,8 +183,8 @@ const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&
 const tx=v=>v&&typeof v==='object'?(v[L]||v.es||''):(v||'');
 function renderHoteles(){
  if(!HOTELES.length){$('#hoteles').innerHTML=`<p class="soon">${esc(T[L].pronto)}</p>`;return}
- $('#hoteles').innerHTML=HOTELES.map(h=>`<div class="hotel"><p class="big">${esc(h.nombre)}</p>${h.zona?`<p class="zona">${esc(tx(h.zona))}</p>`:''}${h.direccion?`<p>${esc(h.direccion)}</p>`:''}${h.nota?`<p class="nota">${esc(tx(h.nota))}</p>`:''}${h.codigo?`<div class="code"><span>${T[L].aCod}: <b>${esc(h.codigo)}</b></span><button type="button" data-copy="${esc(h.codigo)}">${T[L].copiar}</button></div>`:'<div style="height:16px"></div>'}<div class="btns"><a class="pill small" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(h.nombre+', '+(h.direccion||'Valladolid'))}">${T[L].mapa}</a>${h.web?`<a class="pill small line" target="_blank" rel="noopener" href="${esc(h.web)}">${T[L].reservar}</a>`:''}</div></div>`).join('');
- $$('#hoteles [data-copy]').forEach(b=>b.onclick=async()=>{try{await navigator.clipboard.writeText(b.dataset.copy);b.textContent=T[L].copiado}catch(e){}})}
+ $('#hoteles').innerHTML='<div class="hlist">'+HOTELES.map(h=>`<div class="hotel"><div class="hh"><b>${esc(h.nombre)}</b><span>${esc(tx(h.zona))}</span></div><p class="of">${esc(tx(h.oferta))}</p>${h.codigo?`<button type="button" class="chip" data-copy="${esc(h.codigo)}">${T[L].aCod} <b>${esc(h.codigo)}</b> <i>${T[L].copiar}</i></button>`:h.codigoPend?`<span class="chip pend">${T[L].aPend}</span>`:h.frase?`<p class="fr">${esc(tx(h.frase))}</p>`:''}<p class="lk"><a href="tel:+34${esc(h.tel.replace(/\s/g,''))}">${T[L].aLlamar} ${esc(h.tel)}</a> · <a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(h.nombre+', '+h.direccion)}">${T[L].aMapa}</a>${h.web?` · <a target="_blank" rel="noopener" href="${esc(h.web)}">${T[L].reservar}</a>`:''}</p></div>`).join('')+'</div>';
+ $$('#hoteles [data-copy]').forEach(b=>b.onclick=async()=>{try{await navigator.clipboard.writeText(b.dataset.copy);b.querySelector('i').textContent=T[L].copiado}catch(e){}})}
 function applyLang(){document.documentElement.lang=L;$$('[data-t]').forEach(e=>{const v=T[L][e.dataset.t];if(v)e.textContent=v});$$('.lang button').forEach(b=>b.classList.toggle('on',b.dataset.l===L));renderHoteles()}
 $$('.lang button').forEach(b=>b.onclick=()=>{L=b.dataset.l;ls.set('lang',L);applyLang()});
 applyLang();
