@@ -32,6 +32,22 @@
 .code b{letter-spacing:.12em;font-size:16px}
 .code button{background:var(--rose);color:var(--cream);border-radius:999px;padding:6px 14px;font-size:12px;letter-spacing:.1em;text-transform:uppercase}
 .btns{display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
+/* Ajustes save the date (dic 2026) */
+#std .kicker{font-family:var(--disp);font-weight:400;font-size:46px;letter-spacing:.04em;line-height:1;-webkit-text-stroke:.5px currentColor}
+#std .names{margin:22px 0 4px}
+.amp{font-family:var(--disp)!important;font-weight:400;-webkit-text-stroke:.5px currentColor;text-transform:none;vertical-align:0}
+.names .y{display:block;font-size:1em;line-height:.62;margin:.04em 0 .1em;color:var(--rose2)}
+.datecard .disp .amp{font-size:1.15em;line-height:0;color:var(--rose2)}
+#std .date-s,#std .later{font-family:var(--disp);font-weight:400;text-transform:uppercase;font-size:30px;letter-spacing:.03em;line-height:1.1;-webkit-text-stroke:.4px currentColor;max-width:340px;margin-left:auto;margin-right:auto}
+#std .date-s{color:var(--wine);margin-top:20px;white-space:pre-line}
+#std .later{color:var(--rose2)}
+.calTop{margin-top:22px}
+.band{padding:14px 0 12px}
+.cd{max-width:300px}
+.cd b{font-size:24px}
+.cd span{font-size:9px}
+.datecard .pill[data-cal]{background:var(--wine);border-color:var(--wine);padding:17px 30px;font-size:16px;font-weight:500;box-shadow:0 6px 16px rgba(94,42,36,.3)}
+.datecard .pill[data-cal] svg{width:22px;height:22px}
 </style>
 </head>
 <body>
@@ -41,10 +57,12 @@
 <div class="wrap">
   <p class="kicker nm n1">Save the date</p>
   <div class="names disp nm n2"><span>Lily</span><span class="y amp">&amp;</span><span>Ramiro</span></div>
-  <p class="date-s nm n3" data-t="fecha">Sábado, 18 de septiembre de 2027</p>
+  <p class="date-s nm n3" data-t="fecha">Sábado
+18 de septiembre de 2027</p>
   <div class="mesa-w nm n4"><img class="mesa" src="../img/carrito.png?v=1" width="479" height="457" alt="Carrito con flores, vino y ensaimadas"></div>
   <p class="place-l nm n4"><b>Iglesia de Santo Domingo de Guzmán</b>Campaspero (Valladolid)<br><span data-t="hora">13:00 h</span></p>
   <p class="later nm n5" data-t="luego">La invitación llegará más adelante</p>
+  <div class="calTop nm n6"><button class="pill small line" data-cal><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3.5" y="5" width="17" height="15" rx="2.5"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg><span data-t="cal">Añadir a mi calendario</span></button></div>
 </div>
 </section>
 
@@ -120,8 +138,8 @@
 const HOTELES=[
 ];
 const T={
-es:{fecha:'Sábado, 18 de septiembre de 2027',hora:'13:00 h',luego:'La invitación llegará más adelante',dias:'Días',horas:'Horas',min:'Minutos',seg:'Segundos',mes:'Septiembre 2027',dia:'Sábado',cal:'Añadir a mi calendario',aT:'Alojamiento',aP:'Algunos hoteles para que podáis reservar con tiempo.',pronto:'Estamos cerrando precios especiales con varios hoteles de la zona. Muy pronto los tendréis aquí, con su código de descuento.',aCod:'Código',copiar:'Copiar',copiado:'¡Copiado!',mapa:'¿Cómo llegar?',reservar:'Reservar',pie:'¡Guarda la fecha!'},
-en:{fecha:'Saturday, 18 September 2027',hora:'1 pm',luego:'The invitation will follow',dias:'Days',horas:'Hours',min:'Minutes',seg:'Seconds',mes:'September 2027',dia:'Saturday',cal:'Add to my calendar',aT:'Where to stay',aP:'A few hotels so you can book early.',pronto:'We’re arranging special rates with a few hotels nearby. They’ll be here very soon, with their discount codes.',aCod:'Code',copiar:'Copy',copiado:'Copied!',mapa:'Directions',reservar:'Book',pie:'Save the date!'}};
+es:{fecha:'Sábado\n18 de septiembre de 2027',hora:'13:00 h',luego:'La invitación llegará más adelante',dias:'Días',horas:'Horas',min:'Minutos',seg:'Segundos',mes:'Septiembre 2027',dia:'Sábado',cal:'Añadir a mi calendario',aT:'Alojamiento',aP:'Algunos hoteles para que podáis reservar con tiempo.',pronto:'Estamos cerrando precios especiales con varios hoteles de la zona. Muy pronto los tendréis aquí, con su código de descuento.',aCod:'Código',copiar:'Copiar',copiado:'¡Copiado!',mapa:'¿Cómo llegar?',reservar:'Reservar',pie:'¡Guarda la fecha!'},
+en:{fecha:'Saturday\n18 September 2027',hora:'1 pm',luego:'The invitation will follow',dias:'Days',horas:'Hours',min:'Minutes',seg:'Seconds',mes:'September 2027',dia:'Saturday',cal:'Add to my calendar',aT:'Where to stay',aP:'A few hotels so you can book early.',pronto:'We’re arranging special rates with a few hotels nearby. They’ll be here very soon, with their discount codes.',aCod:'Code',copiar:'Copy',copiado:'Copied!',mapa:'Directions',reservar:'Book',pie:'Save the date!'}};
 const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
 const ls={get:k=>{try{return localStorage.getItem(k)}catch(e){return null}},set:(k,v)=>{try{localStorage.setItem(k,v)}catch(e){}}};
 let L=new URLSearchParams(location.search).get('lang')||ls.get('lang')||((navigator.language||'es').startsWith('es')||(navigator.language||'').startsWith('ca')?'es':'en');if(!T[L])L='es';
