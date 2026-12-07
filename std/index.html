@@ -34,18 +34,32 @@
 .btns{display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
 /* Ajustes save the date (dic 2026) */
 #std .kicker{font-family:var(--disp);font-weight:400;font-size:46px;letter-spacing:.04em;line-height:1;-webkit-text-stroke:.5px currentColor}
-#std .names{margin:22px 0 4px}
-.amp{font-family:var(--disp)!important;font-weight:400;-webkit-text-stroke:.5px currentColor;text-transform:none;vertical-align:0}
-.names .y{display:block;font-size:1em;line-height:.62;margin:.04em 0 .1em;color:var(--rose2)}
-.datecard .disp .amp{font-size:1.15em;line-height:0;color:var(--rose2)}
-#std .date-s,#std .later{font-family:var(--disp);font-weight:400;text-transform:uppercase;font-size:30px;letter-spacing:.03em;line-height:1.1;-webkit-text-stroke:.4px currentColor;max-width:340px;margin-left:auto;margin-right:auto}
-#std .date-s{color:var(--wine);margin-top:20px;white-space:pre-line}
+.sep{width:120px;height:0;border:0;border-top:1px solid var(--rose2);opacity:.7;margin:18px auto 0}
+#std .names{margin:16px 0 4px}
+.amp{font-family:Georgia,'Times New Roman',serif!important;font-style:italic;font-weight:400;-webkit-text-stroke:0;text-transform:none;color:var(--rose2)}
+.names .y{display:block;font-size:.5em;line-height:1;margin:.02em 0 .06em}
+.datecard .disp .amp{font-size:.7em;margin:0 .08em}
+#std .date-s,#std .later,.pl{font-family:var(--disp);font-weight:400;text-transform:uppercase;letter-spacing:.03em;line-height:1.1;-webkit-text-stroke:.4px currentColor;max-width:340px;margin-left:auto;margin-right:auto}
+#std .date-s,#std .later{font-size:30px}
+#std .date-s{color:var(--rose2);margin-top:20px;white-space:pre-line}
 #std .later{color:var(--rose2)}
+.place-l{margin-top:16px}
+.place-l .ico{width:42px;height:42px;margin:0 auto 8px;color:var(--wine)}
+.place-l .pl{display:block;color:var(--wine)}
+.place-l .pl.a{font-size:26px;text-wrap:balance}
+#std .later{margin-top:26px}
+#std .date-s,#std .later{text-wrap:balance}
+.place-l .pl.b{font-size:22px;margin-top:6px;opacity:.9}
 .calTop{margin-top:22px}
 .band{padding:14px 0 12px}
 .cd{max-width:300px}
-.cd b{font-size:24px}
+.cd b{font-family:var(--disp);font-size:30px;line-height:1.05;-webkit-text-stroke:.4px currentColor}
 .cd span{font-size:9px}
+.datecard{padding:30px 24px 30px}
+.datecard .m,.datecard .w,.datecard .d{font-family:var(--disp);font-weight:400;text-transform:uppercase;letter-spacing:.04em;-webkit-text-stroke:.4px currentColor;line-height:1.05}
+.datecard .m,.datecard .w{font-size:24px;color:var(--rose2);margin:0}
+.datecard .d{font-size:64px;color:var(--wine);margin:4px 0 2px}
+.datecard .disp{font-size:42px;margin:18px 0 22px}
 .datecard .pill[data-cal]{background:var(--wine);border-color:var(--wine);padding:17px 30px;font-size:16px;font-weight:500;box-shadow:0 6px 16px rgba(94,42,36,.3)}
 .datecard .pill[data-cal] svg{width:22px;height:22px}
 </style>
@@ -56,11 +70,12 @@
 <section class="stage closed" id="std">
 <div class="wrap">
   <p class="kicker nm n1">Save the date</p>
+  <hr class="sep nm n1">
   <div class="names disp nm n2"><span>Lily</span><span class="y amp">&amp;</span><span>Ramiro</span></div>
   <p class="date-s nm n3" data-t="fecha">Sábado
 18 de septiembre de 2027</p>
   <div class="mesa-w nm n4"><img class="mesa" src="../img/carrito.png?v=1" width="479" height="457" alt="Carrito con flores, vino y ensaimadas"></div>
-  <p class="place-l nm n4"><b>Iglesia de Santo Domingo de Guzmán</b>Campaspero (Valladolid)<br><span data-t="hora">13:00 h</span></p>
+  <div class="place-l nm n4"><svg class="ico" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M24 3v8M20.5 6.5h7"/><path d="M17 22l7-11 7 11"/><path d="M17 22v23h14V22"/><path d="M8 45V30l9-6M40 45V30l-9-6"/><path d="M21 45v-6a3 3 0 0 1 6 0v6"/><circle cx="24" cy="28" r="2.2"/><path d="M5 45h38"/><path d="M11 36v3M37 36v3"/></svg><span class="pl a">Iglesia de Santo Domingo de Guzmán</span><span class="pl b">Campaspero (Valladolid) · <span data-t="hora">13:00 h</span></span></div>
   <p class="later nm n5" data-t="luego">La invitación llegará más adelante</p>
   <div class="calTop nm n6"><button class="pill small line" data-cal><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3.5" y="5" width="17" height="15" rx="2.5"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg><span data-t="cal">Añadir a mi calendario</span></button></div>
 </div>
